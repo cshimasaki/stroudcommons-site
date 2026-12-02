@@ -1,0 +1,72 @@
+/* Stroud Commons prototype behaviour: expiring asks, ask filters, directory search, newsletter stub. */
+(function () {
+  var today = new Date();
+  today.setHours(0, 0, 0, 0);
+
+  // 1. Asks expire on their end date (data-until="YYYY-MM-DD"), so nothing out of date stays up.
+  var asks = Array.prototype.slice.call(document.querySelectorAll('.ask[data-until]'));
+  var expired = 0;
+  asks.forEach(function (a) {
+    var until = new Date(a.getAttribute('data-until') + 'T23:59:59');
+    if (until < today) { a.hidden = true; a.setAttribute('data-expired', ''); expired++; }
+  });
+  var note = document.getElementById('expired-note');
+  if (note && expired) {
+    note.textContent = expired === 1
+      ? 'One ask has passed its end date and is hidden automatically.'
+      : expired + ' asks have passed their end date and are hidden automatically.';
+  }
+
+  // 2. Filter asks by kind.
+  var filters = document.querySelectorAll('.filter');
+  var allAsks = document.querySelectorAll('.asks .ask');
+  var empty = document.getElementById('asks-empty');
+  filters.forEach(function (f) {
+    f.addEventListener('click', function () {
+      var kind = f.getAttribute('data-kind');
+      filters.forEach(function (x) { x.setAttribute('aria-pressed', x === f ? 'true' : 'false'); });
+      var shown = 0;
+      allAsks.forEach(function (a) {
+        var show = !a.hasAttribute('data-expired') && (kind === 'all' || a.getAttribute('data-kind') === kind);
+        a.hidden = !show;
+        if (show) shown++;
+      });
+      if (empty) empty.hidden = shown > 0;
+    });
+  });
+
+  // 3. Directory: search by text and filter by theme.
+  var search = document.getElementById('dir-search');
+  var themes = document.querySelectorAll('.theme-chip');
+  var entries = document.querySelectorAll('.entry');
+  var dirEmpty = document.getElementById('dir-empty');
+  var activeTheme = 'all';
+  function applyDir() {
+    var q = search ? search.value.trim().toLowerCase() : '';
+    var shown = 0;
+    entries.forEach(function (e) {
+      var okTheme = activeTheme === 'all' || e.getAttribute('data-theme') === activeTheme;
+      var okText = !q || e.textContent.toLowerCase().indexOf(q) !== -1;
+      e.hidden = !(okTheme && okText);
+      if (!e.hidden) shown++;
+    });
+    if (dirEmpty) dirEmpty.hidden = shown > 0;
+  }
+  if (search) search.addEventListener('input', applyDir);
+  themes.forEach(function (t) {
+    t.addEventListener('click', function () {
+      activeTheme = t.getAttribute('data-theme');
+      themes.forEach(function (x) { x.setAttribute('aria-pressed', x === t ? 'true' : 'false'); });
+      applyDir();
+    });
+  });
+
+  // 4. Newsletter form: not connected in the prototype.
+  document.querySelectorAll('form[data-stub]').forEach(function (form) {
+    form.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      var msg = form.querySelector('.form-msg');
+      if (msg) msg.textContent = 'Prototype only: nothing was sent. The live site will connect this to the newsletter.';
+    });
+  });
+})();
