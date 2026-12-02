@@ -24,7 +24,7 @@
 html { scroll-behavior: smooth; }
 body { margin: 0; background: var(--paper); color: var(--ink); font: 1.0625rem/1.6 var(--sans); -webkit-font-smoothing: antialiased; }
 h1, h2, h3, h4, p, figure, ul, ol { margin: 0; }
-img { max-width: 100%; display: block; }
+img { max-width: 100%; height: auto; display: block; }
 a { color: var(--red); font-weight: 600; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.22em; }
 a:hover { text-decoration-thickness: 2px; color: var(--red-dark); }
 :is(a, button, input, summary, select):focus-visible { outline: 3px solid var(--river); outline-offset: 3px; }
