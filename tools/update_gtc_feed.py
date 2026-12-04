@@ -9,7 +9,7 @@ If the feed can't be read, the pages are left as they were. Standard library onl
     python tools/update_gtc_feed.py --publish   also get the latest copy from GitHub first,
                                                 then commit and push if anything changed
 
-The --publish form runs every morning from Windows Task Scheduler on Chik's computer
+The --publish form runs every day at 1pm from Windows Task Scheduler on Chik's computer
 (task "Stroud Commons - refresh Growing the Commons posts"). It can't run on GitHub:
 Substack refuses requests from GitHub's servers. Its log is
 %LOCALAPPDATA%\\StroudCommons\\gtc-feed.log.

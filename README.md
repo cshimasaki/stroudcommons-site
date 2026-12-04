@@ -19,7 +19,7 @@ The 27 speaker photos in "Come to the Festival of Commoning in Stroud, Sep 12 & 
 
 `tools/update_gtc_feed.py` reads the Growing the Commons Substack feed and refreshes the "Latest from the Growing the Commons blog" lists on the homepage and stories page.
 
-It runs every morning at 9:00 from Windows Task Scheduler on Chik's computer, as `pythonw tools/update_gtc_feed.py --publish`. That gets the latest copy from GitHub, refreshes the lists, and commits and pushes if there's a new post. If the computer was off at 9:00, it runs as soon as it's back on. It skips the day if the folder has unsaved changes. The log is at `%LOCALAPPDATA%\StroudCommons\gtc-feed.log`.
+It runs every day at 1pm from Windows Task Scheduler on Chik's computer, as `pythonw tools/update_gtc_feed.py --publish`. Growing the Commons usually posts on Sunday at about 10:30am, with the occasional midweek post, so 1pm puts Sunday posts on the site the same day. The task gets the latest copy from GitHub, refreshes the lists, and commits and pushes if there's a new post. If the computer was off at 1pm, it runs as soon as it's back on. It skips the day if the folder has unsaved changes. The log is at `%LOCALAPPDATA%\StroudCommons\gtc-feed.log`.
 
 It can't run on GitHub itself: Substack refuses requests from GitHub's servers.
 
