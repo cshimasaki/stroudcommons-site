@@ -1,0 +1,47 @@
+---
+layout: base.njk
+title: Stories from Stroud
+nav: stories
+permalink: /stories.html
+description: "News and longer reads from the people building Stroud's commons."
+proto: Stories imported from the old blog, December 2026.
+---
+  <section class="page-head" aria-labelledby="page-title">
+    <div class="wrap">
+      <span class="kicker">Stories</span>
+      <h1 id="page-title">Stories from Stroud</h1>
+      <p class="lede">News, reports and longer reads from the people building Stroud's commons, since 2023.</p>
+      <p class="write-in">Got a Stroud story? Send it to <a href="mailto:{{ site.contact_email }}?subject=A%20story%20for%20the%20website">{{ site.contact_email }}</a>. We publish news and longer pieces from anyone building commons in the district.</p>
+    </div>
+  </section>
+
+  <section class="section stories-all" aria-label="All stories">
+    <div class="wrap">
+      <div class="filters" role="group" aria-label="Show stories by topic">
+        <button class="filter topic-chip" type="button" data-topic="all" aria-pressed="true">All</button>
+      {%- for key, label in topics %}
+        {%- set count = (collections.stories | withTopic(key)).length %}
+        {%- if count %}
+        <button class="filter topic-chip" type="button" data-topic="{{ key }}" aria-pressed="false">{{ label }} <span>{{ count }}</span></button>
+        {%- endif %}
+      {%- endfor %}
+      </div>
+    {%- for group in collections.stories | byYear %}
+      <section class="year-group" aria-label="{{ group.year }}">
+        <h2 class="year">{{ group.year }}</h2>
+        <ul class="story-rows">
+        {%- for story in group.items %}
+        <li class="story-row" data-topic="{{ story.data.topic }}">
+          <time datetime="{{ story.date | isoDate }}">{{ story.date | niceDate }}</time>
+          <div><a href="{{ story.url }}">{{ story.data.title }}</a><p>{{ story.data.summary or (story.content | excerpt) }}</p><span class="by">{{ story.data.author }}</span></div>
+          <span class="topic">{{ story.data.topic | topicLabel }}</span>
+        </li>
+        {%- endfor %}
+        </ul>
+      </section>
+    {%- endfor %}
+      <p class="empty" id="stories-empty" hidden>No stories on this topic yet.</p>
+    </div>
+  </section>
+
+{% include "gtc-band.njk" %}

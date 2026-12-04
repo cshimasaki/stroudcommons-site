@@ -1,0 +1,58 @@
+# The Climbing Commons page. Edited in Pages CMS under "Climbing Commons page".
+status_label: Open since May 2026
+lede: A bouldering gym at Brimscombe Mill, priced so anyone can climb and run for the people who use it. Next, it moves into full community ownership.
+site_link: https://climbingcommons.org/
+
+numbers:
+  - figure: 2,000+
+    label: people registered since opening
+  - figure: "163"
+    label: active members
+  - figure: £6–7k
+    label: steady monthly income
+  - figure: "4"
+    label: part-time staff, with a fifth being hired
+numbers_updated: December 2026
+
+photo: ""
+photo_alt: ""
+
+why_title: Climbing on the doorstep, at a price people can afford
+why_text: |-
+  Before Climbing Commons, Stroud's nearest bouldering wall was a drive away in Cheltenham. A community survey in 2024 showed strong demand for something local and affordable.
+
+  The gym uses solidarity pricing, so people who can pay a little more help those who can't. Volunteers ran it for the first months, until the income was steady enough to pay staff.
+
+  The summer holidays brought a wave of young climbers. Since September, adult memberships have kept growing, mostly through word of mouth from families who found the wall over the summer.
+quotes:
+  - quote: We were considering moving elsewhere to be nearer a climbing wall, but now we feel a lot more settled in our community.
+    cite: Climber, Sport England impact survey, September 2026
+  - quote: The biggest benefit is that I have an hour every week where I get to be me.
+    cite: Member of the mums-and-babies group
+
+who_title: Schools, Scouts, families and first-timers
+who_text: Group bookings arrive every week. Two staff are now qualified coaches. Kids' coaching has started, and Bouldering Basics courses for adults begin in December and January.
+groups:
+  - Cubs and Scouts
+  - Primary schools
+  - Secondary schools
+  - SEND schools
+  - Youth charities
+  - Birthday parties
+  - Mums and babies
+  - Kids' coaching
+  - Adult beginners
+
+timeline_intro: The gym opened before it was fully a commons. Moving ownership to the community is the next step.
+timeline:
+  - when: "2024"
+    what: Community survey shows demand for a local, affordable wall.
+  - when: "2025"
+    what: Crowdfunding, then building the wall at Brimscombe Mill.
+  - when: May 2026
+    what: Opens, with volunteers running sessions.
+  - when: Autumn 2026
+    what: First paid staff. Coaching starts.
+  - when: "2027"
+    what: Ownership and governance move to a full commons model.
+    next: true

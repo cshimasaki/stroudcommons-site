@@ -1,0 +1,26 @@
+---
+layout: base.njk
+title: Partners and friends
+nav: about
+permalink: /partners.html
+description: Organisations Stroud Commons works with and learns from, in Stroud and further afield.
+proto: Partners carried over from the old website.
+---
+  <section class="page-head" aria-labelledby="page-title">
+    <div class="wrap">
+      <span class="kicker">About</span>
+      <h1 id="page-title">Partners and friends</h1>
+      <p class="lede">Organisations we work with and learn from, in Stroud and further afield.</p>
+    </div>
+  </section>
+
+  <section class="section partners-all" aria-label="Our partners and friends">
+    <div class="wrap">
+      <ul class="partners">
+      {%- for p in partners %}
+        <li class="partner"><a href="{{ p.url }}">{% if p.logo %}<span class="logo"><img src="{{ p.logo }}" alt=""></span>{% endif %}<span class="name ext">{{ p.name }}</span></a><p>{{ p.description }}</p></li>
+      {%- endfor %}
+      </ul>
+      <p class="dir-foot">Descriptions are drafts for the prototype. We'll ask each partner to check theirs. Working on something similar? <a href="mailto:{{ site.contact_email }}?subject=Partnering%20with%20Stroud%20Commons">Get in touch</a>.</p>
+    </div>
+  </section>

@@ -1,0 +1,11 @@
+{#- Story cards. Set `items` (a list of stories) before including. -#}
+<ul class="story-list">
+{%- for story in items %}
+  <li>
+    <span class="kicker">{{ story.data.topic | topicLabel }}</span>
+    <h3><a href="{{ story.url }}">{{ story.data.title }}</a></h3>
+    <p>{{ story.data.summary or (story.content | excerpt) }}</p>
+    <span class="story-meta">{{ story.data.author }} · <time datetime="{{ story.date | isoDate }}">{{ story.date | niceDate }}</time></span>
+  </li>
+{%- endfor %}
+</ul>

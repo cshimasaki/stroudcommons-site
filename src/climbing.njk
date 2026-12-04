@@ -1,0 +1,115 @@
+---
+layout: base.njk
+title: Climbing Commons
+nav: commons
+permalink: /climbing.html
+description: "Climbing Commons: a community bouldering gym at Brimscombe Mill, Stroud, moving into community ownership."
+proto: This is the template every project page would follow.
+---
+{%- set c = climbing %}
+  <div class="wrap crumbs"><a href="/#commons">Our commons</a> / Climbing Commons</div>
+
+  <section class="p-hero" aria-labelledby="p-title">
+    <div class="wrap">
+      <div class="body">
+        <span class="status open">{{ c.status_label }}</span>
+        <h1 id="p-title">Climbing Commons</h1>
+        <p class="lede">{{ c.lede }}</p>
+        <div class="actions">
+          <a class="btn ext" href="{{ c.site_link }}">Book or buy a pass</a>
+          <a href="#support">How to support it</a>
+        </div>
+      </div>
+      <img class="p-logo" src="/assets/climbing-logo.png" alt="Climbing Commons logo" width="668" height="668" loading="eager" eleventy:ignore>
+    </div>
+  </section>
+
+  <section class="numbers" aria-label="Climbing Commons in numbers">
+    <div class="wrap">
+      <ul>
+      {%- for n in c.numbers %}
+        <li><b>{{ n.figure }}</b><span>{{ n.label }}</span></li>
+      {%- endfor %}
+      </ul>
+      <p class="asof">Figures updated {{ c.numbers_updated }}.</p>
+    </div>
+  </section>
+
+  <div class="wrap">
+  {%- if c.photo %}
+    <figure class="p-photo"><img src="{{ c.photo }}" alt="{{ c.photo_alt }}"></figure>
+  {%- else %}
+    <div class="photo-slot" role="img" aria-label="Placeholder for a photo of climbers at Brimscombe Mill">
+      <div><b>Photo: a busy session at the wall</b>Real photos of local climbers go here. We'd use the gym's own pictures, with permission.</div>
+    </div>
+  {%- endif %}
+  </div>
+
+  <section class="section" aria-labelledby="why-title">
+    <div class="wrap two">
+      <div class="prose">
+        <span class="kicker">Why it exists</span>
+        <h2 id="why-title">{{ c.why_title }}</h2>
+        {{ c.why_text | paragraphs | safe }}
+      </div>
+      <div class="quotes">
+      {%- for q in c.quotes %}
+        <div>
+          <p class="quote{% if not loop.first %} small{% endif %}">{{ q.quote }}</p>
+          <p class="cite">{{ q.cite }}</p>
+        </div>
+      {%- endfor %}
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="who-title">
+    <div class="wrap two">
+      <div class="prose">
+        <span class="kicker">Who climbs here</span>
+        <h2 id="who-title">{{ c.who_title }}</h2>
+        {{ c.who_text | paragraphs | safe }}
+      </div>
+      <ul class="groups" aria-label="Groups that climb regularly">
+        {% for g in c.groups %}<li>{{ g }}</li>{% endfor %}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="story-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="story-title">How it got here</h2>
+        <p>{{ c.timeline_intro }}</p>
+      </div>
+      <ol class="timeline">
+      {%- for t in c.timeline %}
+        <li{% if t.next %} class="next"{% endif %}><b>{{ t.when }}</b><span>{{ t.what }}</span></li>
+      {%- endfor %}
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="climb-stories-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="climb-stories-title">Climbing stories</h2>
+        <p>The project in its own words, from the first idea in 2023 to opening day. <a href="/stories.html#climbing">All climbing stories</a></p>
+      </div>
+      {% set items = collections.stories | withTopic("climbing") | limit(3) %}{% include "story-cards.njk" %}
+    </div>
+  </section>
+
+  <section class="band" id="support" aria-labelledby="support-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="stack"><span class="kicker">How to support it</span><h2 id="support-title">Climb, spread the word, or start one</h2></div>
+        <p>Climbing is the main way to support the gym. Every pass and membership keeps it running.</p>
+      </div>
+      <div class="ways3">
+        <div class="way"><h3>Climb and join</h3><p>Day passes, memberships and solidarity prices are all on the gym's own site.</p><a class="ext" href="{{ c.site_link }}">climbingcommons.org</a></div>
+        <div class="way"><h3>Tell a group</h3><p>Schools, youth groups and charities can book group sessions. Pass the word to one you know.</p><a class="ext" href="{{ c.site_link }}">Group bookings</a></div>
+        <div class="way"><h3>Start one in your town</h3><p>Five or six communities are studying how Climbing Commons works. We're happy to share what we've learned.</p><a href="mailto:{{ site.contact_email }}?subject=Starting%20a%20climbing%20commons">Talk to us</a></div>
+      </div>
+    </div>
+  </section>

@@ -1,0 +1,42 @@
+# Partners and friends, shown on the partners page and as logos on the homepage.
+# Edited in Pages CMS under "Partners and friends".
+- name: Growing the Commons
+  url: https://growingthecommons.org/
+  logo: /assets/partners/growing-the-commons.jpg
+  description: A collaboration of people and organisations growing the commons movement, with a blog, a knowledge base and a forum.
+- name: Stroud Trinity Rooms
+  url: https://www.stroudtrinityrooms.org/
+  logo: /assets/partners/trinity-rooms.png
+  description: A food, health and eco hub in Stroud, with a community café, a pantry, a repair café and events.
+- name: Mutual Credit Services
+  url: https://www.mutualcredit.services/
+  logo: /assets/partners/mutual-credit-services.png
+  description: Economic and social tools for a new economy, including mutual credit.
+- name: Local Loop Merseyside
+  url: https://localloop-merseyside.co.uk/
+  logo: /assets/partners/local-loop.png
+  description: A payment network that helps Merseyside businesses clear invoices and get paid on time.
+- name: Island Power
+  url: https://www.island-power.net/
+  logo: /assets/partners/island-power.png
+  description: Energy finance that helps communities own and benefit from the renewable energy they produce.
+- name: Open Food Network UK
+  url: https://openfoodnetwork.org.uk/
+  logo: /assets/partners/open-food-network.png
+  description: Open-source software that lets farmers and food hubs sell online at prices that work for them.
+- name: Ecological Land Co-operative
+  url: https://ecologicalland.coop/
+  logo: /assets/partners/ecological-land-coop.png
+  description: Creates affordable smallholdings for ecological farmers and growers.
+- name: "University of Essex: COVER"
+  url: https://www.essex.ac.uk/centres-and-institutes/commons-organising-values-equalities-and-resilience/our-research
+  logo: /assets/partners/university-of-essex.png
+  description: The university's research centre on commons organising, values, equalities and resilience.
+- name: OICD
+  url: https://oicd.net/
+  logo: /assets/partners/oicd.png
+  description: Frameworks and tools for understanding identity and culture, used in community building, education and conflict resolution.
+- name: Culturans
+  url: https://www.culturans.org/
+  logo: /assets/partners/culturans.png
+  description: Helps cities and communities thrive through arts, culture and civic engagement.

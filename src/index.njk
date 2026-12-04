@@ -1,0 +1,210 @@
+---
+layout: base.njk
+pageTitle: Stroud Commons
+description: "Stroud Commons: things Stroud owns, runs and keeps together. A climbing wall, homes, a festival and more."
+---
+{%- set hero = home.hero %}
+  <section class="hero" aria-labelledby="headline">
+    <div class="wrap">
+      <div>
+        <h1 id="headline">{{ hero.headline }}</h1>
+        <p class="lede">{{ hero.intro }}</p>
+        <div class="actions">
+          <a class="btn" href="#commons">See what we're building</a>
+          <a href="#commoning">What is a commons?</a>
+        </div>
+      </div>
+      <figure>
+        <img src="{{ hero.image }}" alt="{{ hero.image_alt }}" loading="eager" fetchpriority="high">
+        {%- if hero.caption %}
+        <figcaption>{{ hero.caption }}</figcaption>
+        {%- endif %}
+      </figure>
+    </div>
+  </section>
+
+  <section class="numbers" aria-label="Stroud Commons in numbers">
+    <div class="wrap">
+      <ul>
+      {%- for n in home.numbers %}
+        <li><b>{{ n.figure }}</b><span>{{ n.label }}</span></li>
+      {%- endfor %}
+      </ul>
+      <p class="asof">Figures updated {{ home.numbers_updated }}.</p>
+    </div>
+  </section>
+
+  <section class="section" id="commons" aria-labelledby="commons-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="commons-title">Our commons</h2>
+        <p>Each project has its own team and is at a different stage. Stroud Commons links them up so they can share what works.</p>
+      </div>
+{% set f = home.featured %}
+      <article class="feature-project">
+        <div class="body">
+          <span class="status {{ f.status }}">{{ f.status_label }}</span>
+          <h3>{{ f.name }}</h3>
+          <p>{{ f.text }}</p>
+          <div class="links">
+            <a class="btn ghost" href="{{ f.page_link }}">About the project</a>
+            <a class="ext" href="{{ f.site_link }}">{{ f.site_label }}</a>
+          </div>
+        </div>
+        <ul class="facts" aria-label="{{ f.name }} facts">
+        {%- for n in f.facts %}
+          <li><b>{{ n.figure }}</b><span>{{ n.label }}</span></li>
+        {%- endfor %}
+        </ul>
+      </article>
+
+      <div class="grid4">
+      {%- for p in home.projects %}
+        <article class="project">
+          <span class="status {{ p.status }}">{{ p.status_label }}</span>
+          <h3>{{ p.name }}</h3>
+          <p>{{ p.text }}</p>
+          {%- if p.link %}
+          <div class="links"><a{% if p.link | isExternal %} class="ext"{% endif %} href="{{ p.link }}">{{ p.link_label }}</a></div>
+          {%- endif %}
+        </article>
+      {%- endfor %}
+      </div>
+{% if home.ideas %}
+      <div class="ideas">
+        <b>Ideas looking for people:</b>
+        <span>{{ home.ideas }}</span>
+        <a href="mailto:{{ site.contact_email }}?subject=Starting%20a%20new%20commons">Start one with us</a>
+      </div>
+{% endif %}
+    </div>
+  </section>
+
+  <section class="band" id="needed" aria-labelledby="needed-title">
+    <div class="wrap">
+{% set s = home.spotlight %}
+      <div class="spotlight">
+        {%- if s.image %}
+        <img src="{{ s.image }}" alt="{{ s.image_alt }}">
+        {%- endif %}
+        <div class="body">
+          <span class="kicker">{{ s.kicker }}</span>
+          <h2 id="needed-title">{{ s.title }}</h2>
+          <p>{{ s.text }}</p>
+          {%- if s.button_link %}
+          <a class="btn{% if s.button_link | isExternal %} ext{% endif %}" href="{{ s.button_link }}">{{ s.button_label }}</a>
+          {%- endif %}
+        </div>
+      </div>
+
+      <div class="filters" role="group" aria-label="Show asks by type">
+        <button class="filter" type="button" data-kind="all" aria-pressed="true">All</button>
+        <button class="filter" type="button" data-kind="give" aria-pressed="false">Give</button>
+        <button class="filter" type="button" data-kind="invest" aria-pressed="false">Invest</button>
+        <button class="filter" type="button" data-kind="volunteer" aria-pressed="false">Volunteer</button>
+      </div>
+      <ul class="asks">
+      {%- for a in asks %}
+        <li class="ask" data-kind="{{ a.kind }}"{% if a.until %} data-until="{{ a.until | isoDate }}"{% endif %}>
+          <span class="kind">{{ a.kind | capitalize }}</span>
+          <h3>{{ a.title }}</h3>
+          <p>{{ a.text }}</p>
+          {%- if a.link %}
+          <a{% if a.link | isExternal %} class="ext"{% endif %} href="{{ a.link }}">{{ a.link_label or "Find out more" }}</a>
+          {%- endif %}
+          <div class="meta"><span>{{ a.project }}</span><span>{% if a.until_note %}{{ a.until_note }}{% elif a.until %}Until {{ a.until | niceDate }}{% endif %}</span></div>
+        </li>
+      {%- endfor %}
+      </ul>
+      <p class="empty" id="asks-empty" hidden>Nothing of this type right now. Check back soon, or sign up to the newsletter below.</p>
+      <p class="board-note">Each project posts its own asks with an end date. <span id="expired-note"></span></p>
+    </div>
+  </section>
+
+  <section class="section" id="stories" aria-labelledby="stories-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="stack"><span class="kicker">Stories</span><h2 id="stories-title">Stories from Stroud</h2></div>
+        <p>News and longer reads from the people building Stroud's commons. <a href="/stories.html">All stories</a></p>
+      </div>
+      {% set items = collections.stories | limit(3) %}{% include "story-cards.njk" %}
+    </div>
+  </section>
+
+  <section class="section" id="commoning" aria-labelledby="commoning-title">
+    <div class="wrap split">
+      <p class="principles" aria-hidden="true"><span>Own it together.</span><span>Make it affordable.</span><span>Keep it forever.</span></p>
+      <div class="explain">
+        <span class="kicker">What is commoning?</span>
+        <h2 id="commoning-title" class="def">A commons is something a community owns, runs and looks after, for the people who come next as well as for itself.</h2>
+        <ul class="parts">
+          <li><b>A resource</b><span>A climbing wall, a house, a field, a festival.</span></li>
+          <li><b>A community</b><span>The people who use it and depend on it.</span></li>
+          <li><b>Rules</b><span>Agreed together: who can use it, what it costs, and how it's kept available.</span></li>
+        </ul>
+        <p class="local">It's an old idea in Stroud. Cattle still graze Minchinhampton and Rodborough commons under commoners' rights.</p>
+        <div class="faqs">
+          <details class="faq"><summary>Who owns it?</summary><p>The people who use it, through a legal structure such as a co-operative or community society. Our projects are set up so the asset can't be sold off for private profit.</p></details>
+          <details class="faq"><summary>Is it against business?</summary><p>No. Commons trade, pay their way and employ people. Climbing Commons employs four part-time staff. The difference is that any surplus stays with the community instead of going to outside shareholders.</p></details>
+          <details class="faq"><summary>Why not leave it to the council?</summary><p>Councils are stretched, and when money is tight they sell things. A commons is run by the people who use it, so it doesn't depend on the next budget round.</p></details>
+        </div>
+        <div class="links"><a class="ext" href="https://www.commonslab.org.uk/why-commons">Read more: Why commons? (Commons Lab)</a></div>
+      </div>
+    </div>
+  </section>
+
+{% include "gtc-band.njk" %}
+
+  <section class="section" id="directory" aria-labelledby="directory-title">
+    <div class="wrap dir">
+      <div class="intro">
+        <span class="kicker">Directory</span>
+        <h2 id="directory-title">Around Stroud</h2>
+        <p>Groups across the district that care for places, grow food and bring neighbours together. Our own projects are marked.</p>
+        <label class="kicker" for="dir-search">Search the directory</label>
+        <input class="search" id="dir-search" type="search" placeholder="Try “food” or “volunteer”" autocomplete="off">
+        <div class="filters" role="group" aria-label="Filter by theme">
+          <button class="filter theme-chip" type="button" data-theme="all" aria-pressed="true">All</button>
+          <button class="filter theme-chip" type="button" data-theme="food" aria-pressed="false">Food &amp; land</button>
+          <button class="filter theme-chip" type="button" data-theme="spaces" aria-pressed="false">Community spaces</button>
+          <button class="filter theme-chip" type="button" data-theme="leisure" aria-pressed="false">Sport &amp; culture</button>
+        </div>
+        <a class="btn ghost" href="mailto:{{ site.contact_email }}?subject=Add%20us%20to%20the%20directory">Add your organisation</a>
+      </div>
+      <div>
+        <ul class="entries">
+        {%- for e in directory %}
+          <li class="entry" data-theme="{{ e.theme }}"><a{% if e.url | isExternal %} class="ext"{% endif %} href="{{ e.url }}">{{ e.name }}</a><span class="theme">{{ e.theme | themeLabel }}</span><p>{{ e.description }}</p><span class="tags">{% if e.ours %}<span class="tag sc">Stroud Commons</span>{% endif %}{% for t in e.tags %}<span class="tag">{{ t }}</span>{% endfor %}</span></li>
+        {%- endfor %}
+        </ul>
+        <p class="empty" id="dir-empty" hidden>No matches. Try another word, or browse the council's list below.</p>
+        <p class="dir-foot">Sample entries for the prototype. We'll confirm details with each organisation. You can also browse <a class="ext" href="https://www.stroud.gov.uk/community-and-living/community-groups/">Stroud District Council's list of community groups</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div>
+        <h2 id="join-title">Hear when something new starts</h2>
+        <p class="muted" style="margin-top:0.8rem">One short email when there's news: a new commons, a call for help, or the next festival. No more than once a month.</p>
+      </div>
+      <form data-stub novalidate>
+        <label for="email">Your email address</label>
+        <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com">
+        <button class="btn" type="submit">Sign up</button>
+        <p class="form-msg" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <section class="partners-strip" aria-labelledby="partners-title">
+    <div class="wrap">
+      <div class="head-row"><h2 id="partners-title" class="kicker">Partners and friends</h2><a href="/partners.html">About our partners</a></div>
+      <ul class="logos">
+      {%- for p in partners %}
+        <li><a href="{{ p.url }}"><img src="{{ p.logo }}" alt="{{ p.name }}"></a></li>
+      {%- endfor %}
+      </ul>
+    </div>
+  </section>

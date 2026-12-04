@@ -1,0 +1,269 @@
+# Pages CMS (https://app.pagescms.org) editor setup for the Stroud Commons website.
+# Each save in the editor is a commit to this repository; GitHub then rebuilds the site (about 2 minutes).
+
+media:
+  input: src/assets
+  output: /assets
+  extensions: [jpg, jpeg, png, webp, gif]
+
+settings:
+  content:
+    merge: true
+
+content:
+  - name: stories
+    label: Stories
+    type: collection
+    path: src/stories
+    filename: "{primary}.md"
+    exclude: [stories.11tydata.js]
+    subfolders: false
+    view:
+      fields: [title, topic, author, date, draft]
+      primary: title
+      sort: [date, title]
+      search: [title, author]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+        description: The story's web address is made from the title when you first save it, and doesn't change after that.
+      - name: date
+        label: Date
+        type: date
+        required: true
+        options:
+          format: yyyy-MM-dd
+      - name: author
+        label: Author
+        type: string
+        required: true
+      - name: topic
+        label: Topic
+        type: select
+        required: true
+        description: Decides which filter the story appears under, and which project page lists it.
+        options:
+          values:
+            - { value: climbing, label: Climbing }
+            - { value: housing, label: Housing }
+            - { value: festival, label: Festival }
+            - { value: food-land, label: Food & land }
+            - { value: water-energy, label: Water & energy }
+            - { value: stroud, label: Commons in Stroud }
+      - name: summary
+        label: Summary (optional)
+        type: text
+        description: One or two sentences for story lists. Leave empty to use the start of the first paragraph.
+      - name: draft
+        label: Draft
+        type: boolean
+        default: false
+        description: Tick to save without publishing. Untick when it's ready to go live.
+      - name: body
+        label: Story
+        type: rich-text
+        description: "To show a YouTube video, paste its link on a line of its own. Big photos are resized automatically."
+        options:
+          format: html
+          path: src/assets/uploads
+
+  - name: home
+    label: Homepage
+    type: file
+    path: src/_data/home.yml
+    fields:
+      - name: hero
+        label: Top of the page
+        type: object
+        fields:
+          - { name: headline, label: Headline, type: string, required: true }
+          - { name: intro, label: Introduction, type: text }
+          - { name: image, label: Picture, type: image, options: { path: src/assets/uploads } }
+          - { name: image_alt, label: Picture description, type: string, description: "What the picture shows, for people who can't see it." }
+          - { name: caption, label: Picture caption, type: string }
+      - name: numbers
+        label: Numbers
+        type: object
+        list: { min: 0, max: 4 }
+        fields:
+          - { name: figure, label: Number, type: string, required: true }
+          - { name: label, label: What it counts, type: string, required: true }
+      - name: numbers_updated
+        label: Numbers last updated
+        type: string
+        description: For example, December 2026.
+      - name: featured
+        label: Featured project
+        type: object
+        fields:
+          - { name: name, label: Name, type: string }
+          - name: status
+            label: Badge colour
+            type: select
+            options:
+              values:
+                - { value: open, label: Green (open) }
+                - { value: launching, label: Launching }
+                - { value: forming, label: Forming }
+                - { value: annual, label: Annual }
+                - { value: research, label: Research }
+          - { name: status_label, label: Badge text, type: string }
+          - { name: text, label: Description, type: text }
+          - { name: page_link, label: Project page link, type: string }
+          - { name: site_label, label: Project website link text, type: string }
+          - { name: site_link, label: Project website address, type: string }
+          - name: facts
+            label: Facts
+            type: object
+            list: { max: 4 }
+            fields:
+              - { name: figure, label: Number, type: string }
+              - { name: label, label: What it counts, type: string }
+      - name: projects
+        label: Other projects
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Name, type: string, required: true }
+          - name: status
+            label: Badge colour
+            type: select
+            options:
+              values:
+                - { value: open, label: Green (open) }
+                - { value: launching, label: Launching }
+                - { value: forming, label: Forming }
+                - { value: annual, label: Annual }
+                - { value: research, label: Research }
+          - { name: status_label, label: Badge text, type: string }
+          - { name: text, label: Description, type: text }
+          - { name: link_label, label: Link text, type: string }
+          - { name: link, label: Link address, type: string, description: "A web address, or mailto:someone@example.org for an email link." }
+      - name: ideas
+        label: Ideas looking for people
+        type: string
+      - name: spotlight
+        label: "What's needed now: main ask"
+        type: object
+        fields:
+          - { name: kicker, label: Small heading, type: string }
+          - { name: title, label: Heading, type: string }
+          - { name: text, label: Text, type: text }
+          - { name: image, label: Picture, type: image, options: { path: src/assets/uploads } }
+          - { name: image_alt, label: Picture description, type: string }
+          - { name: button_label, label: Button text, type: string }
+          - { name: button_link, label: Button link, type: string, description: "A web address, or mailto:someone@example.org for an email link." }
+
+  - name: asks
+    label: "What's needed"
+    type: file
+    path: src/_data/asks.yml
+    list: true
+    fields:
+      - name: kind
+        label: Type
+        type: select
+        required: true
+        options:
+          values:
+            - { value: give, label: Give }
+            - { value: invest, label: Invest }
+            - { value: volunteer, label: Volunteer }
+      - { name: title, label: Title, type: string, required: true }
+      - { name: text, label: Text, type: text }
+      - { name: link_label, label: Link text, type: string }
+      - { name: link, label: Link address, type: string, description: "A web address, or mailto:someone@example.org for an email link." }
+      - { name: project, label: Project, type: string }
+      - name: until
+        label: End date
+        type: date
+        required: true
+        description: The ask disappears from the site after this date.
+        options:
+          format: yyyy-MM-dd
+      - { name: until_note, label: End date text (optional), type: string, description: "Shown instead of the end date, for example Ongoing." }
+
+  - name: directory
+    label: Directory
+    type: file
+    path: src/_data/directory.yml
+    list: true
+    fields:
+      - { name: name, label: Name, type: string, required: true }
+      - { name: url, label: Website, type: string }
+      - name: theme
+        label: Theme
+        type: select
+        required: true
+        options:
+          values:
+            - { value: food, label: Food & land }
+            - { value: spaces, label: Community spaces }
+            - { value: leisure, label: Sport & culture }
+      - { name: description, label: Description, type: text }
+      - { name: ours, label: A Stroud Commons project, type: boolean, default: false }
+      - { name: tags, label: Tags, type: string, list: true, description: "For example Volunteer, Join, Donate." }
+
+  - name: partners
+    label: Partners and friends
+    type: file
+    path: src/_data/partners.yml
+    list: true
+    fields:
+      - { name: name, label: Name, type: string, required: true }
+      - { name: url, label: Website, type: string }
+      - { name: logo, label: Logo, type: image, options: { path: src/assets/partners } }
+      - { name: description, label: Description, type: text }
+
+  - name: climbing
+    label: Climbing Commons page
+    type: file
+    path: src/_data/climbing.yml
+    fields:
+      - { name: status_label, label: Badge text, type: string }
+      - { name: lede, label: Introduction, type: text }
+      - { name: site_link, label: Gym website, type: string }
+      - name: numbers
+        label: Numbers
+        type: object
+        list: { max: 4 }
+        fields:
+          - { name: figure, label: Number, type: string }
+          - { name: label, label: What it counts, type: string }
+      - { name: numbers_updated, label: Numbers last updated, type: string }
+      - { name: photo, label: Photo, type: image, description: "Leave empty to show the photo placeholder.", options: { path: src/assets/uploads } }
+      - { name: photo_alt, label: Photo description, type: string }
+      - { name: why_title, label: "'Why it exists' heading", type: string }
+      - { name: why_text, label: "'Why it exists' text", type: text, description: Leave a blank line between paragraphs. }
+      - name: quotes
+        label: Quotes
+        type: object
+        list: true
+        fields:
+          - { name: quote, label: Quote, type: text }
+          - { name: cite, label: Who said it, type: string }
+      - { name: who_title, label: "'Who climbs here' heading", type: string }
+      - { name: who_text, label: "'Who climbs here' text", type: text }
+      - { name: groups, label: Groups, type: string, list: true }
+      - { name: timeline_intro, label: "'How it got here' introduction", type: string }
+      - name: timeline
+        label: Timeline
+        type: object
+        list: true
+        fields:
+          - { name: when, label: When, type: string }
+          - { name: what, label: What happened, type: string }
+          - { name: next, label: Still to come, type: boolean, default: false }
+
+  - name: site
+    label: Site settings
+    type: file
+    path: src/_data/site.yml
+    fields:
+      - { name: contact_email, label: Contact email, type: string }
+      - { name: prototype_note, label: Note in the prototype banner, type: string }

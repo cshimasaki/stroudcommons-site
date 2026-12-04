@@ -1,0 +1,18 @@
+{
+  "name": "stroudcommons-site",
+  "private": true,
+  "type": "module",
+  "description": "The Stroud Commons website, built with Eleventy and edited with Pages CMS.",
+  "scripts": {
+    "build": "eleventy",
+    "start": "eleventy --serve"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "3.1.8",
+    "@11ty/eleventy-img": "6.0.4",
+    "js-yaml": "4.1.0"
+  }
+}

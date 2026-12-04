@@ -1,32 +1,60 @@
 # Stroud Commons website
 
-Prototype of the new stroudcommons.org, published with GitHub Pages so people can view it without an account.
+Prototype of the new stroudcommons.org, live at https://cshimasaki.github.io/stroudcommons-site/. Search engines are asked not to index it. Illustrations, the sample directory entries and some links are placeholders.
 
-- `index.html`: homepage
-- `climbing.html`: Climbing Commons project page (the template for every project page)
-- `stories.html`: all Stroud stories, by year, with topic filters
-- `<story-name>/index.html`: one page per story, at the same address it had on the old WordPress blog
-- `styles.css`, `site.js`: shared look and behaviour
-- `assets/`: logo, placeholder illustrations and the stories' pictures (`assets/stories/`)
+## Editing the site (no coding needed)
+
+Everything editors need is in **Pages CMS**: https://app.pagescms.org. Sign in, open the Stroud Commons project, and use the menu on the left:
+
+- **Stories**: write, edit or unpublish stories. Tick *Draft* to save without publishing.
+- **Homepage**: the headline, picture, numbers, projects and the main "What's needed now" ask.
+- **What's needed**: the smaller asks. Each one disappears from the site after its end date.
+- **Directory**, **Partners and friends**, **Climbing Commons page**, **Site settings**.
+
+Saving makes a change in this repository, and GitHub rebuilds and republishes the site in about two minutes.
+
+Tips for stories:
+
+- To show a YouTube video, paste its link on a line of its own.
+- Upload photos straight from a phone or camera. The site shrinks big photos automatically.
+- A story's web address is made from its title when it's first saved, and doesn't change after that.
+- Some older stories have photo captions, which the editor may show as a block of HTML code. Leave it as it is, or edit just the caption text inside it.
+
+### Who can edit
+
+Chik manages the project in Pages CMS by signing in with GitHub. Other editors, such as Dave, are invited by email from the project's *Collaborators* page. They sign in with that email address and don't need a GitHub account. Editors can change content and pictures but not the site's settings or design.
+
+## How it's built
+
+The site is built with [Eleventy](https://www.11ty.dev/) by `.github/workflows/build.yml` every time something changes on `main`.
+
+- `src/stories/*.md`: one file per story. The file name is the story's address, the same as on the old WordPress blog.
+- `src/_data/*.yml`: homepage text, asks, directory, partners, the Climbing Commons page and site settings.
+- `src/_data/gtc_feed.json`: the latest Growing the Commons posts (see below).
+- `src/*.njk`, `src/_includes/`: page templates.
+- `src/styles.css`, `src/site.js`: shared look and behaviour.
+- `src/assets/`: logo, illustrations, partner logos, story pictures (`stories/`) and new uploads (`uploads/`).
+- `.pages.yml`: what Pages CMS shows editors.
+- `eleventy.config.js`: build settings: story lists, dates, YouTube players and photo resizing.
+
+To work on it locally: `npm install`, then `npm start` and open http://localhost:8080.
+
+If the site moves to its own domain, nothing needs changing here: the build picks up the new address from GitHub Pages.
 
 ## Stories
 
-The 34 Stroud posts from the old blog were imported with `tools/import_wordpress.py`. Posts about the wider movement were left out: that writing now lives on the Growing the Commons blog. Re-running the script rebuilds the story pages and the story lists on the homepage and the Climbing Commons page.
+The 34 Stroud posts from the old blog were imported in December 2026. Posts about the wider movement were left out: that writing now lives on the Growing the Commons blog.
 
 The 27 speaker photos in "Come to the Festival of Commoning in Stroud, Sep 12 & 13" (2025) couldn't be imported because the old festival site is offline.
 
 ## Latest Growing the Commons posts
 
-`tools/update_gtc_feed.py` reads the Growing the Commons Substack feed and refreshes the "Latest from the Growing the Commons blog" lists on the homepage and stories page.
+`tools/update_gtc_feed.py` reads the Growing the Commons Substack feed and saves the newest four posts to `src/_data/gtc_feed.json`, which the homepage and stories page show.
 
-It runs every day at 1pm from Windows Task Scheduler on Chik's computer, as `pythonw tools/update_gtc_feed.py --publish`. Growing the Commons usually posts on Sunday at about 10:30am, with the occasional midweek post, so 1pm puts Sunday posts on the site the same day. The task gets the latest copy from GitHub, refreshes the lists, and commits and pushes if there's a new post. If the computer was off at 1pm, it runs as soon as it's back on. It skips the day if the folder has unsaved changes. The log is at `%LOCALAPPDATA%\StroudCommons\gtc-feed.log`.
+It runs every day at 1pm from Windows Task Scheduler on Chik's computer, as `pythonw tools/update_gtc_feed.py --publish`. Growing the Commons usually posts on Sunday at about 10:30am, with the occasional midweek post, so 1pm puts Sunday posts on the site the same day. The task gets the latest copy from GitHub, refreshes the file, and commits and pushes if there's a new post; GitHub then rebuilds the site. If the computer was off at 1pm, it runs as soon as it's back on. It skips the day if the folder has unsaved changes. The log is at `%LOCALAPPDATA%\StroudCommons\gtc-feed.log`.
 
 It can't run on GitHub itself: Substack refuses requests from GitHub's servers.
 
 ## Partners and friends
 
-`partners.html` lists the partners from the old website's homepage, with their logos in `assets/partners/`. The homepage shows the logos in a strip above the footer. The descriptions are drafts for each partner to check.
-
-This is a prototype for discussion. Illustrations, the sample directory entries and some links are placeholders. Search engines are asked not to index it.
-
-Next step: turn this into the editable site (static site generator plus a simple web editing form), so non-technical editors can update it.
+The partners from the old website's homepage, with their logos in `src/assets/partners/`. They're listed on the partners page and as a strip of logos above the homepage footer. The descriptions are drafts for each partner to check.

@@ -1,0 +1,38 @@
+# "Around Stroud" directory. Edited in Pages CMS under "Directory".
+# theme: food (Food & land), spaces (Community spaces) or leisure (Sport & culture)
+- name: Climbing Commons
+  url: /climbing.html
+  theme: leisure
+  description: Community bouldering gym at Brimscombe Mill with solidarity pricing.
+  ours: true
+  tags: [Join, Volunteer]
+- name: Festival of Commoning
+  url: https://www.festivalofcommoning.org/
+  theme: leisure
+  description: An annual gathering on commoning in practice, every October.
+  ours: true
+  tags: [Volunteer, Donate]
+- name: Stroud Community Agriculture
+  url: https://www.stroudcommunityagriculture.org/
+  theme: food
+  description: Members share the costs and the harvest of a local farm.
+  ours: false
+  tags: [Community owned, Join]
+- name: The Heavens Valley
+  url: https://www.heavensvalley.org.uk/
+  theme: food
+  description: Community-owned land in the valley above Stroud.
+  ours: false
+  tags: [Community owned, Volunteer]
+- name: Paganhill Community Group
+  url: https://paganhill.org.uk/
+  theme: spaces
+  description: A volunteer-led community hub at the Octagon in Paganhill.
+  ours: false
+  tags: [Volunteer]
+- name: Trinity Rooms
+  url: https://stroudtrinityrooms.org/
+  theme: spaces
+  description: A venue for community events, meetings and classes.
+  ours: false
+  tags: [Hire]

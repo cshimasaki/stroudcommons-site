@@ -1,0 +1,24 @@
+{#- Growing the Commons band. The post list comes from _data/gtc_feed.json, refreshed daily by tools/update_gtc_feed.py. -#}
+<section class="gtc" id="movement" aria-labelledby="gtc-title">
+  <div class="wrap">
+    <div class="gtc-intro">
+      <span class="kicker">Beyond Stroud</span>
+      <h2 id="gtc-title">Growing the Commons</h2>
+      <p>Growing the Commons is a collaboration of people and organisations, in Stroud and well beyond, building the tools and ideas to grow the commons movement: community ownership of housing, land, energy, water, care and money.</p>
+      <div class="links">
+        <a class="btn" href="https://growingthecommons.org/">Visit Growing the Commons</a>
+        <a class="ext" href="https://knowledge.growingthecommons.org/">Knowledge base</a>
+        <a class="ext" href="https://forum.growingthecommons.org/">Forum</a>
+      </div>
+    </div>
+    <div class="gtc-latest">
+      <h3 class="kicker">Latest from the Growing the Commons blog</h3>
+      <ol class="gtc-feed">
+      {%- for post in gtc_feed %}
+        <li><a href="{{ post.link }}">{{ post.title }}</a><span>{% if post.author %}{{ post.author }} · {% endif %}<time datetime="{{ post.date | isoDate }}">{{ post.date | niceDate }}</time></span></li>
+      {%- endfor %}
+      </ol>
+      <div class="more"><a class="ext" href="https://growingcommons.substack.com/">All posts, and free email sign-up</a><span class="asof">Updated automatically every day.</span></div>
+    </div>
+  </div>
+</section>

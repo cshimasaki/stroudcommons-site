@@ -1,0 +1,40 @@
+---
+layout: base.njk
+---
+{%- set more = collections.stories | withTopic(topic) | without(page.url) | limit(3) %}
+  <div class="wrap crumbs"><a href="/stories.html">Stories</a> / <a href="/stories.html#{{ topic }}">{{ topic | topicLabel }}</a></div>
+
+  <article class="story" data-published="{{ page.date | isoDate }}" aria-labelledby="story-title">
+    <header class="wrap story-head">
+      <span class="kicker">{{ topic | topicLabel }}</span>
+      <h1 id="story-title">{{ title }}</h1>
+      <p class="byline">By <b>{{ author }}</b> · <time datetime="{{ page.date | isoDate }}">{{ page.date | niceDate }}</time></p>
+      <p class="old-note" hidden></p>
+    </header>
+    <div class="wrap">
+      <div class="story-body">
+{{ content | safe }}
+      </div>
+    </div>
+  </article>
+{% if more.length %}
+  <section class="section" aria-labelledby="more-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="more-title">More {{ (topic | topicLabel) | lower }} stories</h2>
+        <p><a href="/stories.html#{{ topic }}">All {{ (topic | topicLabel) | lower }} stories</a></p>
+      </div>
+      {% set items = more %}{% include "story-cards.njk" %}
+    </div>
+  </section>
+{% endif %}
+  <section class="gtc gtc-slim" aria-label="Growing the Commons">
+    <div class="wrap">
+      <div class="gtc-intro">
+        <span class="kicker">Beyond Stroud</span>
+        <h2>More on the commons, most weeks</h2>
+        <p>Growing the Commons publishes writing on community ownership of housing, land, energy, money and more, from Stroud and well beyond.</p>
+      </div>
+      <a class="btn" href="https://growingcommons.substack.com/">Read Growing the Commons</a>
+    </div>
+  </section>

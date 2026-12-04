@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
 """Refresh the 'Latest from the Growing the Commons blog' lists on the site.
 
-Reads the Growing the Commons Substack feed and rewrites the block between
-<!-- gtc-feed:start --> and <!-- gtc-feed:end --> in every page that has one.
-If the feed can't be read, the pages are left as they were. Standard library only.
+Reads the Growing the Commons Substack feed and saves the newest posts to
+src/_data/gtc_feed.json, which the site's pages read when GitHub rebuilds them.
+If the feed can't be read, the file is left as it was. Standard library only.
 
-    python tools/update_gtc_feed.py             update the pages only
+    python tools/update_gtc_feed.py             update the file only
     python tools/update_gtc_feed.py --publish   also get the latest copy from GitHub first,
                                                 then commit and push if anything changed
+                                                (GitHub then rebuilds the site)
 
 The --publish form runs every day at 1pm from Windows Task Scheduler on Chik's computer
 (task "Stroud Commons - refresh Growing the Commons posts"). It can't run on GitHub:
@@ -15,10 +16,9 @@ Substack refuses requests from GitHub's servers. Its log is
 %LOCALAPPDATA%\\StroudCommons\\gtc-feed.log.
 """
 import datetime
-import html
+import json
 import os
 import pathlib
-import re
 import shutil
 import subprocess
 import sys
@@ -29,7 +29,7 @@ from email.utils import parsedate_to_datetime
 FEED = "https://growingcommons.substack.com/feed"
 COUNT = 4
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-START, END = "<!-- gtc-feed:start -->", "<!-- gtc-feed:end -->"
+DATA = ROOT / "src" / "_data" / "gtc_feed.json"
 CREATOR = "{http://purl.org/dc/elements/1.1/}creator"
 UA = "Mozilla/5.0 (compatible; site feed refresher)"
 LOG = pathlib.Path(os.environ.get("LOCALAPPDATA", str(ROOT))) / "StroudCommons" / "gtc-feed.log"
@@ -56,34 +56,17 @@ def latest():
     return posts
 
 
-def render(posts, pad):
-    lines = ['<ol class="gtc-feed">']
-    for p in posts:
-        when = f'<time datetime="{p["date"]:%Y-%m-%d}">{p["date"].day} {p["date"]:%B %Y}</time>'
-        meta = f'{html.escape(p["author"])} · {when}' if p["author"] else when
-        lines.append(f'  <li><a href="{html.escape(p["link"])}">{html.escape(p["title"])}</a><span>{meta}</span></li>')
-    lines.append("</ol>")
-    return ("\n" + pad).join(lines)
-
-
 def refresh():
-    """Rewrite the lists. Returns (pages changed, posts). Raises if the feed can't be read."""
+    """Save the newest posts. Returns (files changed, posts). Raises if the feed can't be read."""
     posts = latest()
     if not posts:
         raise RuntimeError("the feed had no posts")
-    pattern = re.compile(r"([ \t]*)" + re.escape(START) + r".*?" + re.escape(END), re.S)
-    changed = []
-    for page in sorted(ROOT.rglob("*.html")):
-        if ".git" in page.parts:
-            continue
-        text = page.read_text(encoding="utf-8")
-        if START not in text:
-            continue
-        new = pattern.sub(lambda m: m.group(1) + START + "\n" + m.group(1) + render(posts, m.group(1)) + "\n" + m.group(1) + END, text)
-        if new != text:
-            page.write_text(new, encoding="utf-8", newline="\n")
-            changed.append(str(page.relative_to(ROOT)))
-    return changed, posts
+    saved = [{**p, "date": p["date"].date().isoformat()} for p in posts]
+    text = json.dumps(saved, ensure_ascii=False, indent=2) + "\n"
+    if DATA.exists() and DATA.read_text(encoding="utf-8").replace("\r\n", "\n") == text:
+        return [], posts
+    DATA.write_text(text, encoding="utf-8", newline="\n")
+    return [DATA.relative_to(ROOT).as_posix()], posts
 
 
 # ---------- --publish ----------
@@ -116,13 +99,15 @@ def publish():
     except Exception as e:
         log(f"Could not read the Growing the Commons feed: {e}")
         return 1
+    if changed and not git("status", "--porcelain", "--", *changed).stdout.strip():
+        changed = []  # only line endings differed
     if not changed:
         log(f"No new posts. Latest is still: {posts[0]['title']}")
         return 0
     committed = git("commit", "--quiet", "-m", "Refresh latest Growing the Commons posts", "--", *changed)
     pushed = git("push", "--quiet") if not committed.returncode else committed
     if pushed.returncode:
-        log("Updated the pages but could not publish them: " + (pushed.stderr or pushed.stdout).strip())
+        log("Updated the post list but could not publish it: " + (pushed.stderr or pushed.stdout).strip())
         return 1
     log(f"Published. Newest post: {posts[0]['title']}")
     return 0
@@ -135,9 +120,8 @@ def main():
         changed, posts = refresh()
     except Exception as e:  # leave the last good list in place
         sys.exit(f"Could not read the Growing the Commons feed: {e}")
-    for page in changed:
-        print(f"Updated {page}")
-    print(f"Latest post: {posts[0]['title']} ({posts[0]['date']:%d %b %Y}). {len(changed)} page(s) changed.")
+    print(("Updated " + changed[0]) if changed else "No change.")
+    print(f"Latest post: {posts[0]['title']} ({posts[0]['date']:%d %b %Y}).")
 
 
 if __name__ == "__main__":
