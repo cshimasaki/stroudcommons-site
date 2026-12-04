@@ -17,7 +17,9 @@ The 27 speaker photos in "Come to the Festival of Commoning in Stroud, Sep 12 & 
 
 ## Latest Growing the Commons posts
 
-Every morning a GitHub Action (`.github/workflows/gtc-feed.yml`) runs `tools/update_gtc_feed.py`, which reads the Growing the Commons Substack feed and refreshes the "Latest from the Growing the Commons blog" lists. When there's a new post it commits the change and the site republishes. It can also be run by hand from the Actions tab.
+`tools/update_gtc_feed.py` reads the Growing the Commons Substack feed and refreshes the "Latest from the Growing the Commons blog" lists on the homepage and stories page. Run it, commit and push, and the site republishes.
+
+The GitHub Action meant to do this every morning (`.github/workflows/gtc-feed.yml`) is paused: Substack refuses requests from GitHub's servers. It needs to run somewhere Substack accepts, such as a computer at home, before it can be switched back on.
 
 This is a prototype for discussion. Illustrations, the sample directory entries and some links are placeholders. Search engines are asked not to index it.
 
