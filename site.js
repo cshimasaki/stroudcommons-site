@@ -17,8 +17,8 @@
       : expired + ' asks have passed their end date and are hidden automatically.';
   }
 
-  // 2. Filter asks by kind.
-  var filters = document.querySelectorAll('.filter');
+  // 2. Filter asks by kind (only the ask buttons, not the directory or story chips).
+  var filters = document.querySelectorAll('.filter[data-kind]');
   var allAsks = document.querySelectorAll('.asks .ask');
   var empty = document.getElementById('asks-empty');
   filters.forEach(function (f) {
@@ -61,7 +61,47 @@
     });
   });
 
-  // 4. Newsletter form: not connected in the prototype.
+  // 4. Stories page: filter by topic. The topic is kept in the address (stories.html#climbing) so it can be linked.
+  var chips = document.querySelectorAll('.topic-chip');
+  var rows = document.querySelectorAll('.story-row');
+  var groups = document.querySelectorAll('.year-group');
+  var storiesEmpty = document.getElementById('stories-empty');
+  function showTopic(topic) {
+    var shown = 0;
+    chips.forEach(function (c) { c.setAttribute('aria-pressed', c.getAttribute('data-topic') === topic ? 'true' : 'false'); });
+    rows.forEach(function (r) {
+      r.hidden = topic !== 'all' && r.getAttribute('data-topic') !== topic;
+      if (!r.hidden) shown++;
+    });
+    groups.forEach(function (g) { g.hidden = !g.querySelector('.story-row:not([hidden])'); });
+    if (storiesEmpty) storiesEmpty.hidden = shown > 0;
+  }
+  if (chips.length) {
+    chips.forEach(function (c) {
+      c.addEventListener('click', function () {
+        var topic = c.getAttribute('data-topic');
+        showTopic(topic);
+        history.replaceState(null, '', topic === 'all' ? location.pathname : '#' + topic);
+      });
+    });
+    var fromHash = location.hash.slice(1);
+    if (fromHash && document.querySelector('.topic-chip[data-topic="' + fromHash.replace(/[^a-z-]/g, '') + '"]')) showTopic(fromHash);
+  }
+
+  // 5. Stories more than a year old say so, in case details have changed.
+  var story = document.querySelector('article[data-published]');
+  var oldNote = document.querySelector('.old-note');
+  if (story && oldNote) {
+    var published = new Date(story.getAttribute('data-published') + 'T12:00:00');
+    var yearAgo = new Date(today);
+    yearAgo.setFullYear(yearAgo.getFullYear() - 1);
+    if (published < yearAgo) {
+      oldNote.textContent = 'This story is from ' + published.toLocaleDateString('en-GB', { month: 'long', year: 'numeric' }) + '. Some details may have changed since.';
+      oldNote.hidden = false;
+    }
+  }
+
+  // 6. Newsletter form: not connected in the prototype.
   document.querySelectorAll('form[data-stub]').forEach(function (form) {
     form.addEventListener('submit', function (ev) {
       ev.preventDefault();
