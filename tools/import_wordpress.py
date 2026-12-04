@@ -354,7 +354,7 @@ def footer(p):
       </div>
       <div>
         <h4>Contact</h4>
-        <ul><li>{MAIL}</li><li><a href="{p}index.html#about">People and partners</a></li><li><a href="{p}index.html#about">Privacy</a></li></ul>
+        <ul><li>{MAIL}</li><li><a href="{p}partners.html">Partners and friends</a></li><li><a href="{p}index.html#about">Privacy</a></li></ul>
       </div>
     </div>
     <div class="foot-bottom"><span>Stroud, Gloucestershire</span><span>Prototype, December 2026</span></div>

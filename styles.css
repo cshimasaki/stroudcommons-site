@@ -303,6 +303,22 @@ details.faq p { padding-bottom: 0.9rem; color: var(--muted); font-size: 0.98rem;
 .story-body hr { border: 0; border-top: 1px solid var(--rule); margin-block: 2em; }
 .story-body iframe.video { display: block; width: 100%; aspect-ratio: 16 / 9; height: auto; border: 0; background: var(--sand); }
 
+/* Partners and friends */
+.partners-all .wrap { padding-top: clamp(1.4rem, 2.5vw, 2rem); }
+.partners { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr)); gap: 0.9rem; }
+.partner { background: var(--white); border: 1px solid var(--rule); padding: 1.1rem; display: grid; gap: 0.6rem; align-content: start; }
+.partner a { color: var(--ink); text-decoration: none; display: grid; gap: 0.9rem; justify-items: start; }
+.partner .logo { height: 4.5rem; display: flex; align-items: center; }
+.partner .logo img, .logos img { width: auto; max-width: 100%; max-height: 100%; }
+.partner .name { font: 600 1.25rem/1.2 var(--serif); letter-spacing: -0.01em; }
+.partner a:hover .name { color: var(--red); text-decoration: underline; }
+.partner p { font-size: 0.95rem; color: var(--muted); line-height: 1.5; }
+.partners-strip .wrap { padding-block: clamp(2rem, 4vw, 3rem); border-top: 1px solid var(--ink); }
+.partners-strip .head-row { display: flex; justify-content: space-between; align-items: baseline; gap: 0.5rem 1.5rem; flex-wrap: wrap; margin-bottom: 1rem; }
+.logos { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 8.5rem), 1fr)); gap: 0.6rem; }
+.logos a { display: flex; align-items: center; justify-content: center; height: 4.75rem; padding: 0.6rem 0.8rem; background: var(--white); border: 1px solid var(--rule); }
+.logos a:hover { border-color: var(--ink); }
+
 /* Responsive */
 @media (max-width: 1000px) {
   .grid4 { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 1.4rem; }
