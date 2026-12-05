@@ -203,7 +203,7 @@ description: "Stroud Commons: things Stroud owns, runs and keeps together. A cli
       <div class="head-row"><h2 id="partners-title" class="kicker">Partners and friends</h2><a href="/partners.html">About our partners</a></div>
       <ul class="logos">
       {%- for p in partners %}
-        <li><a href="{{ p.url }}"><img src="{{ p.logo }}" alt="{{ p.name }}"></a></li>
+        <li><a href="{{ p.url }}">{% if p.logo %}<img src="{{ p.logo }}" alt="{{ p.name }}">{% else %}<span class="logo-name">{{ p.name }}</span>{% endif %}</a></li>
       {%- endfor %}
       </ul>
     </div>
