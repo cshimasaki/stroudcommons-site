@@ -1,11 +1,13 @@
-# Homepage text and pictures. Edited in Pages CMS under "Homepage".
 hero:
   headline: What can Stroud own and run together?
-  intro: Local people are running a climbing wall, building homes that stay affordable, and keeping the places we share in community hands, for good.
+  intro: >-
+    Local people are running a climbing wall, building homes that stay
+    affordable, and keeping the places we share in community hands, for good.
   image: /assets/valleys-textile.jpg
-  image_alt: Textile print of a blue river winding past red mill buildings and green hills.
-  caption: Placeholder illustration. For the live site we'd commission a Stroud printmaker or textile artist.
-
+  image_alt: >-
+    Textile print of a blue river winding past red mill buildings and green
+    hills.
+  caption: ""
 numbers:
   - figure: 2,000+
     label: people registered to climb at Brimscombe Mill since May
@@ -16,12 +18,15 @@ numbers:
   - figure: 5 or 6
     label: other communities studying how Climbing Commons works
 numbers_updated: December 2026
-
 featured:
   name: Climbing Commons
   colour: green
   status_label: Open
-  text: A bouldering gym at Brimscombe Mill with solidarity pricing, built so that climbing in Stroud doesn't mean a drive to Cheltenham. Schools, Scout groups and a mums-and-babies group all climb here every week. Next, the gym moves into full community ownership.
+  text: >-
+    A bouldering gym at Brimscombe Mill with solidarity pricing, built so that
+    climbing in Stroud doesn't mean a drive to Cheltenham. Schools, Scout groups
+    and a mums-and-babies group all climb here every week. Next, the gym moves
+    into full community ownership.
   page_link: /climbing.html
   site_label: Book a climb at climbingcommons.org
   site_link: https://climbingcommons.org/
@@ -34,39 +39,48 @@ featured:
       label: part-time staff, one more being hired
     - figure: May 2026
       label: opened, run by volunteers at first
-
 projects:
   - name: Housing Commons
     colour: ochre
     status_label: Launching
-    text: Homes bought without debt, let at fair rents and never sold on. The first house is being finalised.
+    text: >-
+      Homes bought without debt, let at fair rents and never sold on. The first
+      house is being finalised.
     link_label: Ask about housing
     link: /contact.html?about=housing
   - name: Tiny House Commons
     colour: blue
     status_label: Forming
-    text: Moveable homes for trainee growers on local farms, and a workshop where tradespeople teach young people to build them.
+    text: >-
+      Moveable homes for trainee growers on local farms, and a workshop where
+      tradespeople teach young people to build them.
     link_label: How you can help
     link: "#needed"
   - name: Festival of Commoning
     colour: red
     status_label: Every October
-    text: Two days of talks, workshops, music and shared meals. The films from all three festivals are free to watch.
+    text: >-
+      Two days of talks, workshops, music and shared meals. The films from all
+      three festivals are free to watch.
     link_label: Festival website
     link: https://www.festivalofcommoning.org/
   - name: Commons Lab
     colour: grey
     status_label: Research
-    text: Research, toolkits and playbooks that help commons projects start, grow and trade with one another.
+    text: >-
+      Research, toolkits and playbooks that help commons projects start, grow
+      and trade with one another.
     link_label: Commons Lab website
     link: https://www.commonslab.org.uk/
-
 ideas: community energy, water, care, food.
-
 spotlight:
   kicker: Tiny House Commons
   title: Could you pass on a trade?
-  text: Tiny House Commons is setting up a community workshop where retired and working builders, plumbers and electricians teach young people to build homes they could live in. If you have the skills, or know a funder who could help start it, the team would love to hear from you.
+  text: >-
+    Tiny House Commons is setting up a community workshop where retired and
+    working builders, plumbers and electricians teach young people to build
+    homes they could live in. If you have the skills, or know a funder who could
+    help start it, the team would love to hear from you.
   image: /assets/carpenter-print.jpg
   image_alt: Two-colour print of a carpenter's hand pushing a plane along a board.
   button_label: Contact the tiny house team
