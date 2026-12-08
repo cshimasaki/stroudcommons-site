@@ -16,7 +16,7 @@ numbers:
     label: people at the 2026 Festival of Commoning
   - figure: 34%
     label: of festival tickets were free or reduced-price
-  - figure: 5 or 6
+  - figure: "6"
     label: other communities studying how Climbing Commons works
 numbers_updated: December 2026
 build:
@@ -36,17 +36,35 @@ questions:
   title: Questions people ask
   items:
     - question: Who owns it?
-      answer: The people who use it, through a legal structure such as a co-operative or community society. Our projects are set up so the asset can't be sold off for private profit.
+      answer: >-
+        The people who use it, through a legal structure such as a co-operative
+        or community society. Our projects are set up so the asset can't be sold
+        off for private profit.
     - question: Is it against business?
-      answer: No. Commons trade, pay their way and employ people. Climbing Commons employs four part-time staff. The difference is that any surplus stays with the community instead of going to outside shareholders.
+      answer: >-
+        No. Commons trade, pay their way and employ people. Climbing Commons
+        employs four part-time staff. The difference is that any surplus stays
+        with the community instead of going to outside shareholders.
     - question: Why not leave it to the council?
-      answer: Councils are stretched, and when money is tight they sell things. A commons is run by the people who use it, so it doesn't depend on the next budget round.
+      answer: >-
+        Councils are stretched, and when money is tight they sell things. A
+        commons is run by the people who use it, so it doesn't depend on the
+        next budget round.
     - question: How is it paid for?
-      answer: Through a mix of community investment, crowdfunding, grants and fair charges for using it. Climbing Commons began with a crowdfunder, and Housing Commons buys homes without taking on debt.
+      answer: >-
+        Through a mix of community investment, crowdfunding, grants and fair
+        charges for using it. Climbing Commons began with a crowdfunder, and
+        Housing Commons buys homes without taking on debt.
     - question: What if I can't afford it?
-      answer: Commons set prices for fairness, not profit. Climbing Commons uses solidarity pricing, where people who can pay a bit more help others pay less. About a third of Festival of Commoning tickets were free or reduced-price.
+      answer: >-
+        Commons set prices for fairness, not profit. Climbing Commons uses
+        solidarity pricing, where people who can pay a bit more help others pay
+        less. About a third of Festival of Commoning tickets were free or
+        reduced-price.
     - question: How can I get involved?
-      answer: Use one, join one, help run one, or start a new one. Each project lists what it needs right now, from an hour of your time to an investment.
+      answer: >-
+        Use one, join one, help run one, or start a new one. Each project lists
+        what it needs right now, from an hour of your time to an investment.
       link_label: See what's needed now
       link: "#needed"
   more_label: "Read more: Why commons? (Commons Lab)"
