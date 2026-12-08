@@ -38,24 +38,43 @@ description: "Stroud Commons: things Stroud owns, runs and keeps together. A cli
         <p class="local">It's an old idea in Stroud. Cattle still graze Minchinhampton and Rodborough commons under commoners' rights.</p>
       </div>
      </div>
+{%- set q = home.questions %}
+{%- if q and q.items and q.items.length %}
       <div class="questions">
-        <p class="kicker">Questions people ask</p>
-        <div class="qa-grid">
-          <div class="qa"><h3>Who owns it?</h3><p>The people who use it, through a legal structure such as a co-operative or community society. Our projects are set up so the asset can't be sold off for private profit.</p></div>
-          <div class="qa"><h3>Is it against business?</h3><p>No. Commons trade, pay their way and employ people. Climbing Commons employs four part-time staff. The difference is that any surplus stays with the community instead of going to outside shareholders.</p></div>
-          <div class="qa"><h3>Why not leave it to the council?</h3><p>Councils are stretched, and when money is tight they sell things. A commons is run by the people who use it, so it doesn't depend on the next budget round.</p></div>
+        <h3 class="kicker">{{ q.title or "Questions people ask" }}</h3>
+        <div class="faq-cols">
+        {%- for col in q.items | slice(2) %}
+          <div class="faqs">
+          {%- for item in col %}
+            <details class="faq"><summary>{{ item.question }}</summary><div class="answer">{{ item.answer | paragraphs | safe }}{% if item.link %}<p><a{% if item.link | isExternal %} class="ext"{% endif %} href="{{ item.link }}">{{ item.link_label or "Find out more" }}</a></p>{% endif %}</div></details>
+          {%- endfor %}
+          </div>
+        {%- endfor %}
         </div>
-        <div class="links"><a class="ext" href="https://www.commonslab.org.uk/why-commons">Read more: Why commons? (Commons Lab)</a></div>
+        {%- if q.more_link %}
+        <div class="links"><a{% if q.more_link | isExternal %} class="ext"{% endif %} href="{{ q.more_link }}">{{ q.more_label or "Read more" }}</a></div>
+        {%- endif %}
       </div>
+{%- endif %}
     </div>
   </section>
 
   <section class="section" id="commons" aria-labelledby="commons-title">
     <div class="wrap">
-      <div class="section-head">
+      <div class="section-head stacked">
         <h2 id="commons-title">Our commons</h2>
-        <p>Each project has its own team and is at a different stage. Stroud Commons links them up so they can share what works.</p>
       </div>
+{%- set b = home.build %}
+{%- if b and b.points and b.points.length %}
+      <div class="building">
+        <h3 class="kicker">{{ b.title }}</h3>
+        <ul>
+        {%- for pt in b.points %}
+          <li><b>{{ pt.label }}</b>{% if pt.text %}<span>{{ pt.text }}</span>{% endif %}</li>
+        {%- endfor %}
+        </ul>
+      </div>
+{%- endif %}
 {% set f = home.featured %}
       <article class="feature-project">
         <div class="body">
@@ -153,19 +172,17 @@ description: "Stroud Commons: things Stroud owns, runs and keeps together. A cli
     </div>
   </section>
 
-{%- set b = home.build %}
-{%- if b and b.points and b.points.length %}
-  <section class="build" aria-labelledby="build-title">
+  <section class="numbers" aria-labelledby="numbers-title">
     <div class="wrap">
-      <h2 id="build-title">{{ b.title }}</h2>
+      <h2 class="kicker numbers-title" id="numbers-title">Stroud Commons in numbers</h2>
       <ul>
-      {%- for p in b.points %}
-        <li><b>{{ p.label }}</b>{% if p.text %}<span>{{ p.text }}</span>{% endif %}</li>
+      {%- for n in home.numbers %}
+        <li><b>{{ n.figure }}</b><span>{{ n.label }}</span></li>
       {%- endfor %}
       </ul>
+      <p class="asof">Figures updated {{ home.numbers_updated }}.</p>
     </div>
   </section>
-{%- endif %}
 
   <section class="section" id="directory" aria-labelledby="directory-title">
     <div class="wrap dir">

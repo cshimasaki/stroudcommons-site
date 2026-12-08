@@ -96,10 +96,21 @@ content:
           - { name: image, label: Picture, type: image, options: { path: src/assets/uploads } }
           - { name: image_alt, label: Picture description, type: string, description: "What the picture shows, for people who can't see it." }
           - { name: caption, label: Picture caption, type: string }
-      - name: build
-        label: What we build
+      - name: numbers
+        label: Numbers
         type: object
-        description: The band of short statements below the articles.
+        list: { min: 0, max: 4 }
+        fields:
+          - { name: figure, label: Number, type: string, required: true }
+          - { name: label, label: What it counts, type: string, required: true }
+      - name: numbers_updated
+        label: Numbers last updated
+        type: string
+        description: For example, December 2026.
+      - name: build
+        label: What we're building
+        type: object
+        description: The short statements under the "Our commons" heading.
         fields:
           - { name: title, label: Heading, type: string }
           - name: points
@@ -109,6 +120,23 @@ content:
             fields:
               - { name: label, label: Short statement, type: string, required: true, description: "Two or three words, for example Democratic." }
               - { name: text, label: One line explaining it, type: string }
+      - name: questions
+        label: Questions people ask
+        type: object
+        description: The questions under "What is commoning?". Each one opens to show its answer.
+        fields:
+          - { name: title, label: Heading, type: string }
+          - name: items
+            label: Questions
+            type: object
+            list: { min: 0, max: 10 }
+            fields:
+              - { name: question, label: Question, type: string, required: true }
+              - { name: answer, label: Answer, type: text, required: true }
+              - { name: link_label, label: Link text (optional), type: string }
+              - { name: link, label: Link address (optional), type: string, description: "A web address, or #needed for What's needed now." }
+          - { name: more_label, label: Read more link text, type: string }
+          - { name: more_link, label: Read more link address, type: string }
       - name: featured
         label: Featured project
         type: object
