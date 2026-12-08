@@ -1,0 +1,25 @@
+# The contact page. Edited in Pages CMS under "Contact page".
+# Messages are sent by Web3Forms (https://web3forms.com) to the email address the form key was made for.
+form_key: ""
+intro: Questions, ideas, offers of help, or a story for the website. Send us a message and one of the team will reply.
+topics:
+  - key: general
+    label: A general question
+  - key: housing
+    label: Housing Commons
+  - key: invest
+    label: Investing in Housing Commons
+  - key: tiny-house
+    label: Tiny House Commons and the workshop
+  - key: funding
+    label: Suggesting a funder
+  - key: new-commons
+    label: Starting a new commons
+  - key: climbing
+    label: Starting a climbing commons
+  - key: directory
+    label: Adding an organisation to the directory
+  - key: story
+    label: A story for the website
+  - key: partnering
+    label: Partnering with Stroud Commons

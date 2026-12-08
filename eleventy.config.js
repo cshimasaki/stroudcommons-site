@@ -65,6 +65,8 @@ export default function (eleventyConfig) {
     api.getFilteredByGlob("src/stories/*.md").filter((s) => !s.data.draft).sort((a, b) => b.date - a.date));
 
   eleventyConfig.addGlobalData("topics", TOPICS);
+  // The site's full address (set by the GitHub build), for the contact form's return page.
+  eleventyConfig.addGlobalData("siteUrl", (process.env.SITE_URL || "").replace(/\/$/, ""));
   eleventyConfig.addFilter("niceDate", niceDate);
   eleventyConfig.addFilter("monthYear", monthYear);
   eleventyConfig.addFilter("isoDate", (d) => asDate(d).toISOString().slice(0, 10));

@@ -321,6 +321,24 @@ details.faq p { padding-bottom: 0.9rem; color: var(--muted); font-size: 0.98rem;
 .logos a:hover { border-color: var(--ink); }
 .logos .logo-name { font: 600 1.05rem/1.15 var(--serif); color: var(--ink); text-align: center; }
 
+/* Contact page */
+.contact-form { display: grid; gap: 1.1rem; max-width: 38rem; }
+.contact-form .field { display: grid; gap: 0.35rem; }
+.contact-form label { font-weight: 600; font-size: 0.95rem; }
+.contact-form :is(input, select, textarea) { width: 100%; font: inherit; padding: 0.7rem 0.85rem; border: 1.5px solid var(--ink); border-radius: 3px; background: var(--white); color: var(--ink); }
+.contact-form textarea { resize: vertical; min-height: 9rem; }
+.contact-form .hint { font-size: 0.85rem; color: var(--muted); }
+.contact-form .send { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 1rem; }
+.contact-form .send .form-msg { flex-basis: auto; flex: 1 1 16rem; margin: 0; }
+.contact-form .form-msg.error { color: var(--red); }
+.contact-form button { font: inherit; cursor: pointer; }
+.contact-form button:disabled { opacity: 0.55; cursor: not-allowed; }
+.contact-form .privacy { font-size: 0.85rem; color: var(--muted); max-width: 34rem; }
+.contact-form .botcheck { display: none; }
+.contact-done { max-width: 38rem; background: var(--white); border-left: 3px solid var(--moss); padding: 1.2rem 1.4rem; display: grid; gap: 0.6rem; }
+.contact-done h2 { font: 600 1.5rem/1.2 var(--serif); }
+.contact-done:focus { outline: none; }
+
 /* Responsive */
 @media (max-width: 1000px) {
   .grid4 { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 1.4rem; }

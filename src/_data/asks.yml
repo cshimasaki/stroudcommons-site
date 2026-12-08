@@ -4,14 +4,14 @@
   title: Seed funding for Tiny House Commons
   text: Until it has seed funding, the project runs on a few volunteers' spare time. Do you know a funder for community-led housing, land-based work or skills training?
   link_label: Suggest a funder
-  link: mailto:hello@stroudcommons.org?subject=Seed%20funding%20for%20Tiny%20House%20Commons
+  link: /contact.html?about=funding
   project: Tiny House Commons
   until: 2027-06-30
 - kind: invest
   title: Rent vouchers for the second house
   text: From £500. The prospectus is being prepared, so register your interest and we'll send it when it's ready. Investing carries risk, so read the prospectus before you decide.
   link_label: Register interest
-  link: mailto:hello@stroudcommons.org?subject=Housing%20Commons%20investment
+  link: /contact.html?about=invest
   project: Housing Commons
   until: 2027-12-31
   until_note: Open until the prospectus is out

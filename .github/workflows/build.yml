@@ -33,6 +33,7 @@ jobs:
       - run: npx @11ty/eleventy
         env:
           PATH_PREFIX: ${{ steps.pages.outputs.base_path }}/
+          SITE_URL: ${{ steps.pages.outputs.base_url }}
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _site

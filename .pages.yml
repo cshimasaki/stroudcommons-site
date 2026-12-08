@@ -143,7 +143,7 @@ content:
           - { name: status_label, label: Badge text, type: string }
           - { name: text, label: Description, type: text }
           - { name: link_label, label: Link text, type: string }
-          - { name: link, label: Link address, type: string, description: "A web address, or mailto:someone@example.org for an email link." }
+          - { name: link, label: Link address, type: string, description: "A web address, or /contact.html?about=housing to open the contact form with a topic picked (topic codes are on the Contact page)." }
       - name: ideas
         label: Ideas looking for people
         type: string
@@ -157,7 +157,7 @@ content:
           - { name: image, label: Picture, type: image, options: { path: src/assets/uploads } }
           - { name: image_alt, label: Picture description, type: string }
           - { name: button_label, label: Button text, type: string }
-          - { name: button_link, label: Button link, type: string, description: "A web address, or mailto:someone@example.org for an email link." }
+          - { name: button_link, label: Button link, type: string, description: "A web address, or /contact.html?about=housing to open the contact form with a topic picked (topic codes are on the Contact page)." }
 
   - name: asks
     label: "What's needed"
@@ -177,7 +177,7 @@ content:
       - { name: title, label: Title, type: string, required: true }
       - { name: text, label: Text, type: text }
       - { name: link_label, label: Link text, type: string }
-      - { name: link, label: Link address, type: string, description: "A web address, or mailto:someone@example.org for an email link." }
+      - { name: link, label: Link address, type: string, description: "A web address, or /contact.html?about=housing to open the contact form with a topic picked (topic codes are on the Contact page)." }
       - { name: project, label: Project, type: string }
       - name: until
         label: End date
@@ -260,10 +260,29 @@ content:
           - { name: what, label: What happened, type: string }
           - { name: next, label: Still to come, type: boolean, default: false }
 
+  - name: contact
+    label: Contact page
+    type: file
+    path: src/_data/contact.yml
+    fields:
+      - name: form_key
+        label: Form key
+        type: string
+        description: "The Web3Forms access key. Messages go to the email address the key was made for. Leave empty to switch the form off."
+      - { name: intro, label: Introduction, type: text }
+      - name: topics
+        label: Topics
+        type: object
+        list: true
+        description: "The choices under 'What's it about?'. Buttons elsewhere open the form on a topic with /contact.html?about= followed by its code."
+        fields:
+          - { name: label, label: Topic, type: string, required: true }
+          - { name: key, label: Code, type: string, required: true, pattern: { regex: "^[a-z0-9-]+$", message: "Lower-case letters, numbers and dashes only." }, description: "Don't change the code of a topic that buttons already link to." }
+
   - name: site
     label: Site settings
     type: file
     path: src/_data/site.yml
     fields:
-      - { name: contact_email, label: Contact email, type: string }
+      - { name: contact_email, label: Contact email, type: string, description: Shown on the contact page for people who'd rather email. }
       - { name: prototype_note, label: Note in the prototype banner, type: string }

@@ -1,0 +1,61 @@
+---
+layout: base.njk
+title: Contact us
+nav: contact
+permalink: /contact.html
+description: Send a message to the Stroud Commons team.
+---
+{#- Buttons elsewhere link here with a topic picked: /contact.html?about=housing (keys are in _data/contact.yml). -#}
+  <section class="page-head" aria-labelledby="page-title">
+    <div class="wrap">
+      <span class="kicker">Contact</span>
+      <h1 id="page-title">Get in touch</h1>
+      <p class="lede">{{ contact.intro }}</p>
+    </div>
+  </section>
+
+  <section class="section contact" aria-label="Send us a message">
+    <div class="wrap">
+      <form class="contact-form" action="https://api.web3forms.com/submit" method="POST" data-contact{% if not contact.form_key %} data-off{% endif %}>
+        <input type="hidden" name="access_key" value="{{ contact.form_key }}">
+        <input type="hidden" name="from_name" value="Stroud Commons website">
+        <input type="hidden" name="subject" value="Message from the Stroud Commons website">
+        {%- if siteUrl %}
+        <input type="hidden" name="redirect" value="{{ siteUrl }}/contact-thanks.html">
+        {%- endif %}
+        <input type="checkbox" name="botcheck" class="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+        <div class="field">
+          <label for="c-topic">What's it about?</label>
+          <select id="c-topic" name="topic">
+          {%- for t in contact.topics %}
+            <option value="{{ t.label }}" data-key="{{ t.key }}">{{ t.label }}</option>
+          {%- endfor %}
+          </select>
+        </div>
+        <div class="field">
+          <label for="c-name">Your name</label>
+          <input id="c-name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="c-email">Your email address</label>
+          <input id="c-email" name="email" type="email" autocomplete="email" required>
+          <span class="hint">So we can reply to you.</span>
+        </div>
+        <div class="field">
+          <label for="c-message">Your message</label>
+          <textarea id="c-message" name="message" rows="7" required></textarea>
+        </div>
+        <div class="send">
+          <button class="btn" type="submit"{% if not contact.form_key %} disabled{% endif %}>Send message</button>
+          <p class="form-msg" role="status">{% if not contact.form_key %}The form isn't switched on yet. Please email <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a> instead.{% endif %}</p>
+        </div>
+        <p class="privacy">We only use your details to reply to you. The form is run by Web3Forms, which passes your message to us by email and doesn't keep a copy. You can also email us at <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a>.</p>
+      </form>
+      <div class="contact-done" hidden tabindex="-1">
+        <h2>Thanks, your message is on its way</h2>
+        <p>One of the team will reply by email, usually within a few days.</p>
+        <p><a href="/">Back to the homepage</a></p>
+      </div>
+    </div>
+  </section>

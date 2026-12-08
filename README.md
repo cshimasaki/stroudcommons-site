@@ -9,7 +9,7 @@ Everything editors need is in **Pages CMS**: https://app.pagescms.org. Sign in, 
 - **Stories**: write, edit or unpublish stories. Tick *Draft* to save without publishing.
 - **Homepage**: the headline, picture, numbers, projects and the main "What's needed now" ask.
 - **What's needed**: the smaller asks. Each one disappears from the site after its end date.
-- **Directory**, **Partners and friends**, **Climbing Commons page**, **Site settings**.
+- **Directory**, **Partners and friends**, **Climbing Commons page**, **Contact page**, **Site settings**.
 
 Saving makes a change in this repository, and GitHub rebuilds and republishes the site in about two minutes.
 
@@ -19,6 +19,18 @@ Tips for stories:
 - Upload photos straight from a phone or camera. The site shrinks big photos automatically.
 - A story's web address is made from its title when it's first saved, and doesn't change after that.
 - Some older stories have photo captions, which the editor may show as a block of HTML code. Leave it as it is, or edit just the caption text inside it.
+
+### Contact form
+
+Every "contact us" button on the site opens the contact page (`/contact.html`). A button can pick the topic in advance: `/contact.html?about=housing` opens the form on Housing Commons. The topic codes are listed on the Contact page in the editor. Use these links in the editor wherever you'd otherwise put an email link.
+
+Messages are sent by [Web3Forms](https://web3forms.com), which emails them on and doesn't keep a copy. They go to whichever address the form key was made for, meant to be hello@stroudcommons.org, which forwards to Dave. To switch the form on, or to change where messages go:
+
+1. Go to https://web3forms.com, choose *Create Access Key*, and enter the address messages should go to.
+2. Web3Forms emails the key to that address.
+3. In Pages CMS, open **Contact page**, paste the key into **Form key** and save.
+
+Until there's a key, the page says the form isn't switched on yet and shows the contact email from **Site settings** instead. The key isn't a secret: it can only send messages to that one address.
 
 ### Who can edit
 

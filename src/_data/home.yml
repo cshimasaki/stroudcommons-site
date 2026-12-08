@@ -41,7 +41,7 @@ projects:
     status_label: Launching
     text: Homes bought without debt, let at fair rents and never sold on. The first house is being finalised.
     link_label: Ask about housing
-    link: mailto:hello@stroudcommons.org?subject=Housing%20Commons
+    link: /contact.html?about=housing
   - name: Tiny House Commons
     status: forming
     status_label: Forming
@@ -70,4 +70,4 @@ spotlight:
   image: /assets/carpenter-print.jpg
   image_alt: Two-colour print of a carpenter's hand pushing a plane along a board.
   button_label: Contact the tiny house team
-  button_link: mailto:hello@stroudcommons.org?subject=Tiny%20house%20workshop
+  button_link: /contact.html?about=tiny-house
