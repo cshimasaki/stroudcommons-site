@@ -90,6 +90,9 @@ figcaption { font-size: 0.8rem; color: var(--muted); line-height: 1.4; margin-to
 /* Section shell */
 .section .wrap { padding-block: clamp(2.75rem, 5vw, 5rem); }
 .section + .section .wrap { border-top: 1px solid var(--ink); }
+/* A light beige section to break up the page; no dividing lines needed around it */
+.tint { background: var(--sand); }
+.hero + .section.tint .wrap, .tint + .section .wrap { border-top: 0; }
 .section-head { display: flex; justify-content: space-between; align-items: end; gap: 1rem 2rem; flex-wrap: wrap; margin-bottom: clamp(1.4rem, 2.5vw, 2.2rem); }
 .section-head p { max-width: 46ch; color: var(--muted); }
 .section-head.stacked { display: grid; justify-content: start; gap: 0.8rem; }
