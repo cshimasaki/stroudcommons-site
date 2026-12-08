@@ -12,7 +12,7 @@ settings:
 
 content:
   - name: stories
-    label: Stories
+    label: Articles
     type: collection
     path: src/stories
     filename: "{primary}.md"

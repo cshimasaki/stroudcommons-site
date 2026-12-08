@@ -96,7 +96,7 @@
     var yearAgo = new Date(today);
     yearAgo.setFullYear(yearAgo.getFullYear() - 1);
     if (published < yearAgo) {
-      oldNote.textContent = 'This story is from ' + published.toLocaleDateString('en-GB', { month: 'long', year: 'numeric' }) + '. Some details may have changed since.';
+      oldNote.textContent = 'This article is from ' + published.toLocaleDateString('en-GB', { month: 'long', year: 'numeric' }) + '. Some details may have changed since.';
       oldNote.hidden = false;
     }
   }

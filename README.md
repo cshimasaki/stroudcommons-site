@@ -6,19 +6,19 @@ Prototype of the new stroudcommons.org, live at https://cshimasaki.github.io/str
 
 Everything editors need is in **Pages CMS**: https://app.pagescms.org. Sign in, open the Stroud Commons project, and use the menu on the left:
 
-- **Stories**: write, edit or unpublish stories. Tick *Draft* to save without publishing.
+- **Articles**: write, edit or unpublish articles. Tick *Draft* to save without publishing.
 - **Homepage**: the headline, picture, numbers, projects and the main "What's needed now" ask.
 - **What's needed**: the smaller asks. Each one disappears from the site after its end date.
 - **Directory**, **Partners and friends**, **Climbing Commons page**, **Contact page**, **Site settings**.
 
 Saving makes a change in this repository, and GitHub rebuilds and republishes the site in about two minutes.
 
-Tips for stories:
+Tips for articles:
 
 - To show a YouTube video, paste its link on a line of its own.
 - Upload photos straight from a phone or camera. The site shrinks big photos automatically.
-- A story's web address is made from its title when it's first saved, and doesn't change after that.
-- Some older stories have photo captions, which the editor may show as a block of HTML code. Leave it as it is, or edit just the caption text inside it.
+- An article's web address is made from its title when it's first saved, and doesn't change after that.
+- Some older articles have photo captions, which the editor may show as a block of HTML code. Leave it as it is, or edit just the caption text inside it.
 
 ### Contact form
 
@@ -40,7 +40,7 @@ Chik manages the project in Pages CMS by signing in with GitHub. Other editors, 
 
 The site is built with [Eleventy](https://www.11ty.dev/) by `.github/workflows/build.yml` every time something changes on `main`.
 
-- `src/stories/*.md`: one file per story. The file name is the story's address, the same as on the old WordPress blog.
+- `src/stories/*.md`: one file per article (the site calls them articles; the files and the `/stories.html` address keep the old name). The file name is the article's address, the same as on the old WordPress blog.
 - `src/_data/*.yml`: homepage text, asks, directory, partners, the Climbing Commons page and site settings.
 - `src/_data/gtc_feed.json`: the latest Growing the Commons posts (see below).
 - `src/*.njk`, `src/_includes/`: page templates.

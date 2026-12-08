@@ -1,23 +1,22 @@
 ---
 layout: base.njk
-title: Stories from Stroud
+title: Articles
 nav: stories
 permalink: /stories.html
 description: "News and longer reads from the people building Stroud's commons."
-proto: Stories imported from the old blog, December 2026.
+proto: Articles imported from the old blog, December 2026.
 ---
   <section class="page-head" aria-labelledby="page-title">
     <div class="wrap">
-      <span class="kicker">Stories</span>
-      <h1 id="page-title">Stories from Stroud</h1>
+      <h1 id="page-title">Articles</h1>
       <p class="lede">News, reports and longer reads from the people building Stroud's commons, since 2023.</p>
-      <p class="write-in">Got a Stroud story? <a href="/contact.html?about=story">Send it to us</a>. We publish news and longer pieces from anyone building commons in the district.</p>
+      <p class="write-in">Got a Stroud story? <a href="/contact.html?about=article">Send it to us</a>. We publish news and longer pieces from anyone building commons in the district.</p>
     </div>
   </section>
 
-  <section class="section stories-all" aria-label="All stories">
+  <section class="section stories-all" aria-label="All articles">
     <div class="wrap">
-      <div class="filters" role="group" aria-label="Show stories by topic">
+      <div class="filters" role="group" aria-label="Show articles by topic">
         <button class="filter topic-chip" type="button" data-topic="all" aria-pressed="true">All</button>
       {%- for key, label in topics %}
         {%- set count = (collections.stories | withTopic(key)).length %}
@@ -40,7 +39,7 @@ proto: Stories imported from the old blog, December 2026.
         </ul>
       </section>
     {%- endfor %}
-      <p class="empty" id="stories-empty" hidden>No stories on this topic yet.</p>
+      <p class="empty" id="stories-empty" hidden>No articles on this topic yet.</p>
     </div>
   </section>
 

@@ -23,6 +23,28 @@ description: "Stroud Commons: things Stroud owns, runs and keeps together. A cli
     </div>
   </section>
 
+  <section class="section" id="commoning" aria-labelledby="commoning-title">
+    <div class="wrap split">
+      <p class="principles" aria-hidden="true"><span>Own it together.</span><span>Make it affordable.</span><span>Keep it forever.</span></p>
+      <div class="explain">
+        <span class="kicker">What is commoning?</span>
+        <h2 id="commoning-title" class="def">A commons is something a community owns, runs and looks after, for the people who come next as well as for itself.</h2>
+        <ul class="parts">
+          <li><b>A resource</b><span>A climbing wall, a house, a field, a festival.</span></li>
+          <li><b>A community</b><span>The people who use it and depend on it.</span></li>
+          <li><b>Rules</b><span>Agreed together: who can use it, what it costs, and how it's kept available.</span></li>
+        </ul>
+        <p class="local">It's an old idea in Stroud. Cattle still graze Minchinhampton and Rodborough commons under commoners' rights.</p>
+        <div class="faqs">
+          <details class="faq"><summary>Who owns it?</summary><p>The people who use it, through a legal structure such as a co-operative or community society. Our projects are set up so the asset can't be sold off for private profit.</p></details>
+          <details class="faq"><summary>Is it against business?</summary><p>No. Commons trade, pay their way and employ people. Climbing Commons employs four part-time staff. The difference is that any surplus stays with the community instead of going to outside shareholders.</p></details>
+          <details class="faq"><summary>Why not leave it to the council?</summary><p>Councils are stretched, and when money is tight they sell things. A commons is run by the people who use it, so it doesn't depend on the next budget round.</p></details>
+        </div>
+        <div class="links"><a class="ext" href="https://www.commonslab.org.uk/why-commons">Read more: Why commons? (Commons Lab)</a></div>
+      </div>
+    </div>
+  </section>
+
   <section class="section" id="commons" aria-labelledby="commons-title">
     <div class="wrap">
       <div class="section-head">
@@ -118,9 +140,9 @@ description: "Stroud Commons: things Stroud owns, runs and keeps together. A cli
 
   <section class="section" id="stories" aria-labelledby="stories-title">
     <div class="wrap">
-      <div class="section-head">
-        <div class="stack"><span class="kicker">Stories</span><h2 id="stories-title">Stories from Stroud</h2></div>
-        <p>News and longer reads from the people building Stroud's commons. <a href="/stories.html">All stories</a></p>
+      <div class="section-head stacked">
+        <h2 id="stories-title">Articles</h2>
+        <p>News and longer reads from the people building Stroud's commons. <a href="/stories.html">All articles</a></p>
       </div>
       {% set items = collections.stories | limit(3) %}{% include "story-cards.njk" %}
     </div>
@@ -137,30 +159,6 @@ description: "Stroud Commons: things Stroud owns, runs and keeps together. A cli
       <p class="asof">Figures updated {{ home.numbers_updated }}.</p>
     </div>
   </section>
-
-  <section class="section" id="commoning" aria-labelledby="commoning-title">
-    <div class="wrap split">
-      <p class="principles" aria-hidden="true"><span>Own it together.</span><span>Make it affordable.</span><span>Keep it forever.</span></p>
-      <div class="explain">
-        <span class="kicker">What is commoning?</span>
-        <h2 id="commoning-title" class="def">A commons is something a community owns, runs and looks after, for the people who come next as well as for itself.</h2>
-        <ul class="parts">
-          <li><b>A resource</b><span>A climbing wall, a house, a field, a festival.</span></li>
-          <li><b>A community</b><span>The people who use it and depend on it.</span></li>
-          <li><b>Rules</b><span>Agreed together: who can use it, what it costs, and how it's kept available.</span></li>
-        </ul>
-        <p class="local">It's an old idea in Stroud. Cattle still graze Minchinhampton and Rodborough commons under commoners' rights.</p>
-        <div class="faqs">
-          <details class="faq"><summary>Who owns it?</summary><p>The people who use it, through a legal structure such as a co-operative or community society. Our projects are set up so the asset can't be sold off for private profit.</p></details>
-          <details class="faq"><summary>Is it against business?</summary><p>No. Commons trade, pay their way and employ people. Climbing Commons employs four part-time staff. The difference is that any surplus stays with the community instead of going to outside shareholders.</p></details>
-          <details class="faq"><summary>Why not leave it to the council?</summary><p>Councils are stretched, and when money is tight they sell things. A commons is run by the people who use it, so it doesn't depend on the next budget round.</p></details>
-        </div>
-        <div class="links"><a class="ext" href="https://www.commonslab.org.uk/why-commons">Read more: Why commons? (Commons Lab)</a></div>
-      </div>
-    </div>
-  </section>
-
-{% include "gtc-band.njk" %}
 
   <section class="section" id="directory" aria-labelledby="directory-title">
     <div class="wrap dir">
@@ -189,6 +187,8 @@ description: "Stroud Commons: things Stroud owns, runs and keeps together. A cli
       </div>
     </div>
   </section>
+
+{% include "gtc-band.njk" %}
 
   <section class="join" aria-labelledby="join-title">
     <div class="wrap">

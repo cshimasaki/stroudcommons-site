@@ -93,8 +93,8 @@ proto: This is the template every project page would follow.
   <section class="section" aria-labelledby="climb-stories-title">
     <div class="wrap">
       <div class="section-head">
-        <h2 id="climb-stories-title">Climbing stories</h2>
-        <p>The project in its own words, from the first idea in 2023 to opening day. <a href="/stories.html#climbing">All climbing stories</a></p>
+        <h2 id="climb-stories-title">Climbing articles</h2>
+        <p>The project in its own words, from the first idea in 2023 to opening day. <a href="/stories.html#climbing">All climbing articles</a></p>
       </div>
       {% set items = collections.stories | withTopic("climbing") | limit(3) %}{% include "story-cards.njk" %}
     </div>

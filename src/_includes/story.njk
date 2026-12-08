@@ -2,7 +2,7 @@
 layout: base.njk
 ---
 {%- set more = collections.stories | withTopic(topic) | without(page.url) | limit(3) %}
-  <div class="wrap crumbs"><a href="/stories.html">Stories</a> / <a href="/stories.html#{{ topic }}">{{ topic | topicLabel }}</a></div>
+  <div class="wrap crumbs"><a href="/stories.html">Articles</a> / <a href="/stories.html#{{ topic }}">{{ topic | topicLabel }}</a></div>
 
   <article class="story" data-published="{{ page.date | isoDate }}" aria-labelledby="story-title">
     <header class="wrap story-head">
@@ -21,8 +21,8 @@ layout: base.njk
   <section class="section" aria-labelledby="more-title">
     <div class="wrap">
       <div class="section-head">
-        <h2 id="more-title">More {{ (topic | topicLabel) | lower }} stories</h2>
-        <p><a href="/stories.html#{{ topic }}">All {{ (topic | topicLabel) | lower }} stories</a></p>
+        <h2 id="more-title">More {{ topic | topicLabel }} articles</h2>
+        <p><a href="/stories.html#{{ topic }}">All {{ topic | topicLabel }} articles</a></p>
       </div>
       {% set items = more %}{% include "story-cards.njk" %}
     </div>
