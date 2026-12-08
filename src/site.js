@@ -106,7 +106,7 @@
     form.addEventListener('submit', function (ev) {
       ev.preventDefault();
       var msg = form.querySelector('.form-msg');
-      if (msg) msg.textContent = 'Prototype only: nothing was sent. The live site will connect this to the newsletter.';
+      if (msg) msg.textContent = 'Prototype only: nothing was sent. The live site will connect this to the article emails.';
     });
   });
 

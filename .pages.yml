@@ -96,17 +96,19 @@ content:
           - { name: image, label: Picture, type: image, options: { path: src/assets/uploads } }
           - { name: image_alt, label: Picture description, type: string, description: "What the picture shows, for people who can't see it." }
           - { name: caption, label: Picture caption, type: string }
-      - name: numbers
-        label: Numbers
+      - name: build
+        label: What we build
         type: object
-        list: { min: 0, max: 4 }
+        description: The band of short statements below the articles.
         fields:
-          - { name: figure, label: Number, type: string, required: true }
-          - { name: label, label: What it counts, type: string, required: true }
-      - name: numbers_updated
-        label: Numbers last updated
-        type: string
-        description: For example, December 2026.
+          - { name: title, label: Heading, type: string }
+          - name: points
+            label: Statements
+            type: object
+            list: { min: 0, max: 5 }
+            fields:
+              - { name: label, label: Short statement, type: string, required: true, description: "Two or three words, for example Democratic." }
+              - { name: text, label: One line explaining it, type: string }
       - name: featured
         label: Featured project
         type: object

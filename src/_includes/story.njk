@@ -19,6 +19,13 @@ layout: base.njk
       {%- endif %}
 {{ content | safe }}
       </div>
+      <form class="signup-slim" data-stub novalidate aria-labelledby="signup-title">
+        <p id="signup-title"><b>New articles by email.</b> About once a month. Unsubscribe any time.</p>
+        <label class="sr-only" for="signup-email">Your email address</label>
+        <input id="signup-email" name="email" type="email" autocomplete="email" placeholder="Your email address">
+        <button class="btn ghost" type="submit">Sign up</button>
+        <p class="form-msg" role="status"></p>
+      </form>
     </div>
   </article>
 {% if more.length %}

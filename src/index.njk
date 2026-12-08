@@ -153,17 +153,19 @@ description: "Stroud Commons: things Stroud owns, runs and keeps together. A cli
     </div>
   </section>
 
-  <section class="numbers" aria-labelledby="numbers-title">
+{%- set b = home.build %}
+{%- if b and b.points and b.points.length %}
+  <section class="build" aria-labelledby="build-title">
     <div class="wrap">
-      <h2 class="kicker numbers-title" id="numbers-title">Stroud Commons in numbers</h2>
+      <h2 id="build-title">{{ b.title }}</h2>
       <ul>
-      {%- for n in home.numbers %}
-        <li><b>{{ n.figure }}</b><span>{{ n.label }}</span></li>
+      {%- for p in b.points %}
+        <li><b>{{ p.label }}</b>{% if p.text %}<span>{{ p.text }}</span>{% endif %}</li>
       {%- endfor %}
       </ul>
-      <p class="asof">Figures updated {{ home.numbers_updated }}.</p>
     </div>
   </section>
+{%- endif %}
 
   <section class="section" id="directory" aria-labelledby="directory-title">
     <div class="wrap dir">

@@ -21,6 +21,7 @@
 }
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 html { scroll-behavior: smooth; }
 body { margin: 0; background: var(--paper); color: var(--ink); font: 1.0625rem/1.6 var(--sans); -webkit-font-smoothing: antialiased; }
 h1, h2, h3, h4, p, figure, ul, ol { margin: 0; }
@@ -78,7 +79,16 @@ figcaption { font-size: 0.8rem; color: var(--muted); line-height: 1.4; margin-to
 .numbers span { font-size: 0.95rem; color: var(--muted); line-height: 1.4; max-width: 24ch; }
 .numbers .asof { margin-top: 0.9rem; font-size: 0.8rem; color: var(--muted); }
 .numbers .numbers-title { margin-bottom: 0.9rem; }
-.numbers + .section .wrap, .hero + .section .wrap { border-top: 1px solid var(--ink); }
+.numbers + .section .wrap, .build + .section .wrap, .hero + .section .wrap { border-top: 1px solid var(--ink); }
+/* What we build */
+.build .wrap { padding-block: 0 clamp(2.2rem, 4vw, 3.2rem); }
+.build h2 { margin-bottom: 1.1rem; }
+.build ul { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); border-top: 1.5px solid var(--ink); }
+.build li { padding: 1rem 1.25rem 0 0; display: grid; gap: 0.45rem; align-content: start; }
+.build li + li { padding-left: 1.25rem; border-left: 1px solid var(--rule); }
+.build li:last-child { padding-right: 0; }
+.build b { font: 600 clamp(1.45rem, 2vw, 1.9rem)/1.08 var(--serif); letter-spacing: -0.02em; }
+.build span { font-size: 0.95rem; color: var(--muted); line-height: 1.4; }
 
 /* Section shell */
 .section .wrap { padding-block: clamp(2.75rem, 5vw, 5rem); }
@@ -182,6 +192,15 @@ figcaption { font-size: 0.8rem; color: var(--muted); line-height: 1.4; margin-to
 .join input[type="email"] { flex: 1 1 14rem; min-width: 0; font: inherit; padding: 0.7rem 0.85rem; border: 1.5px solid var(--ink); border-radius: 3px; background: var(--white); color: var(--ink); }
 .join button { font: inherit; }
 .form-msg { flex-basis: 100%; font-size: 0.9rem; color: var(--moss); min-height: 1.4em; }
+/* Quiet sign-up at the end of each article */
+.story-body:has(+ .signup-slim) { padding-bottom: 1.8rem; }
+.signup-slim { max-width: 42rem; margin-bottom: clamp(2.5rem, 5vw, 4rem); padding-top: 1rem; border-top: 1px solid var(--rule); display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 0.8rem; font-size: 0.95rem; }
+.signup-slim > p:first-child { flex-basis: 100%; color: var(--muted); }
+.signup-slim > p:first-child b { color: var(--ink); font-weight: 600; }
+.signup-slim input { flex: 1 1 14rem; min-width: 0; font: inherit; padding: 0.5rem 0.75rem; border: 1px solid var(--rule); border-radius: 3px; background: var(--white); color: var(--ink); }
+.signup-slim .btn { font: inherit; font-weight: 650; padding: 0.5rem 0.95rem; }
+.signup-slim .form-msg { min-height: 0; }
+.signup-slim .form-msg:empty { display: none; }
 
 /* Footer */
 .foot { background: var(--ink); color: var(--sand); }
@@ -355,6 +374,8 @@ figcaption { font-size: 0.8rem; color: var(--muted); line-height: 1.4; margin-to
   .numbers ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .numbers li:nth-child(3) { border-left: 0; padding-left: 0; }
   .numbers li:nth-child(n+3) { border-top: 1px solid var(--rule); margin-top: 1rem; }
+  .build ul { grid-template-columns: 1fr; }
+  .build li, .build li + li { grid-template-columns: minmax(9rem, 15rem) minmax(0, 1fr); align-items: baseline; gap: 0.3rem 1.5rem; padding: 0.85rem 0; border-left: 0; border-bottom: 1px solid var(--rule); }
   .foot-top { grid-template-columns: 1fr 1fr; }
   .timeline { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 1.5rem; border-top: 0; }
   .timeline li { border-top: 1.5px solid var(--ink); }
@@ -379,6 +400,7 @@ figcaption { font-size: 0.8rem; color: var(--muted); line-height: 1.4; margin-to
   .grid4 { grid-template-columns: 1fr; row-gap: 0; }
   .project, .project:nth-child(odd), .project:nth-child(even) { border-left: 0; padding: 1.1rem 0; border-bottom: 1px solid var(--rule); }
   .numbers ul { grid-template-columns: 1fr 1fr; }
+  .build li, .build li + li { grid-template-columns: 1fr; }
   .feature-project .facts { grid-template-columns: 1fr 1fr; }
   .parts li { grid-template-columns: 1fr; gap: 0.15rem; }
   .foot-top { grid-template-columns: 1fr; }

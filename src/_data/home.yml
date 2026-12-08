@@ -9,16 +9,19 @@ hero:
     Textile print of a blue river winding past red mill buildings and green
     hills.
   caption: ""
-numbers:
-  - figure: 2,000+
-    label: people registered to climb at Brimscombe Mill since May
-  - figure: "240"
-    label: people at the 2026 Festival of Commoning
-  - figure: 34%
-    label: of festival tickets were free or reduced-price
-  - figure: 5 or 6
-    label: other communities studying how Climbing Commons works
-numbers_updated: December 2026
+build:
+  title: What we build
+  points:
+    - label: Democratic
+      text: Run by the people who use it.
+    - label: Less need for money
+      text: Sharing what we have means each of us needs less money to live well.
+    - label: Locked for good
+      text: A strong asset lock means it can never be sold off for private profit.
+    - label: Scalable
+      text: Simple enough for other towns to copy.
+    - label: Ready to federate
+      text: Built to join with other commons, sharing money, skills and what works.
 featured:
   name: Climbing Commons
   colour: green
