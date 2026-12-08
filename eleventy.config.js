@@ -66,6 +66,8 @@ export default function (eleventyConfig) {
 
   eleventyConfig.addGlobalData("topics", TOPICS);
   // The site's full address (set by the GitHub build), for the contact form's return page.
+  // Changes with every build, so browsers fetch the new stylesheet and script instead of an old saved copy.
+  eleventyConfig.addGlobalData("buildId", Date.now().toString(36));
   eleventyConfig.addGlobalData("siteUrl", (process.env.SITE_URL || "").replace(/\/$/, ""));
   eleventyConfig.addFilter("niceDate", niceDate);
   eleventyConfig.addFilter("monthYear", monthYear);

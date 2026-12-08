@@ -64,34 +64,29 @@ description: "Stroud Commons: things Stroud owns, runs and keeps together. A cli
       <div class="section-head stacked">
         <h2 id="commons-title">Our commons</h2>
       </div>
-{%- set b = home.build %}
-{%- if b and b.points and b.points.length %}
-      <div class="building">
-        <h3 class="kicker">{{ b.title }}</h3>
-        <ul>
-        {%- for pt in b.points %}
-          <li><b>{{ pt.label }}</b>{% if pt.text %}<span>{{ pt.text }}</span>{% endif %}</li>
-        {%- endfor %}
-        </ul>
-      </div>
-{%- endif %}
 {% set f = home.featured %}
-      <article class="feature-project">
-        <div class="body">
+      <div class="feature-project">
+        <article class="body" aria-labelledby="featured-title">
           <span class="status c-{{ f.colour }}">{{ f.status_label }}</span>
-          <h3>{{ f.name }}</h3>
+          <h3 id="featured-title">{{ f.name }}</h3>
           <p>{{ f.text }}</p>
           <div class="links">
             <a class="btn ghost" href="{{ f.page_link }}">About the project</a>
             <a class="ext" href="{{ f.site_link }}">{{ f.site_label }}</a>
           </div>
+        </article>
+{%- set b = home.build %}
+{%- if b and b.points and b.points.length %}
+        <div class="building">
+          <h3 class="kicker">{{ b.title }}</h3>
+          <ul>
+          {%- for pt in b.points %}
+            <li><b>{{ pt.label }}</b>{% if pt.text %}<span>{{ pt.text }}</span>{% endif %}</li>
+          {%- endfor %}
+          </ul>
         </div>
-        <ul class="facts" aria-label="{{ f.name }} facts">
-        {%- for n in f.facts %}
-          <li><b>{{ n.figure }}</b><span>{{ n.label }}</span></li>
-        {%- endfor %}
-        </ul>
-      </article>
+{%- endif %}
+      </div>
 
       <div class="grid4">
       {%- for p in home.projects %}

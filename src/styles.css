@@ -81,13 +81,11 @@ figcaption { font-size: 0.8rem; color: var(--muted); line-height: 1.4; margin-to
 .numbers .numbers-title { margin-bottom: 0.9rem; }
 .numbers + .section .wrap, .hero + .section .wrap { border-top: 1px solid var(--ink); }
 /* What we're building (under the Our commons heading) */
-.building { display: grid; gap: 0.75rem; margin-bottom: clamp(1.8rem, 3.5vw, 2.8rem); }
-.building ul { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); border-top: 1.5px solid var(--ink); }
-.building li { padding: 0.9rem 1.1rem 0 0; display: grid; gap: 0.35rem; align-content: start; }
-.building li + li { padding-left: 1.1rem; border-left: 1px solid var(--rule); }
-.building li:last-child { padding-right: 0; }
-.building b { font: 600 clamp(1.3rem, 1.8vw, 1.6rem)/1.1 var(--serif); letter-spacing: -0.015em; }
-.building span { font-size: 0.92rem; color: var(--muted); line-height: 1.4; }
+.building { display: grid; gap: 0.7rem; }
+.building ul { list-style: none; padding: 0; border-top: 1.5px solid var(--ink); }
+.building li { padding: 0.75rem 0; border-bottom: 1px solid var(--rule); display: grid; grid-template-columns: minmax(8rem, 11rem) minmax(0, 1fr); gap: 0.2rem 1.2rem; align-items: baseline; }
+.building b { font: 600 1.28rem/1.15 var(--serif); letter-spacing: -0.015em; }
+.building span { font-size: 0.93rem; color: var(--muted); line-height: 1.4; }
 
 /* Section shell */
 .section .wrap { padding-block: clamp(2.75rem, 5vw, 5rem); }
@@ -111,13 +109,7 @@ figcaption { font-size: 0.8rem; color: var(--muted); line-height: 1.4; margin-to
 /* Featured project */
 .feature-project { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: clamp(1.5rem, 4vw, 4rem); padding-bottom: clamp(1.6rem, 3vw, 2.4rem); border-bottom: 1px solid var(--rule); align-items: start; }
 .feature-project .body { display: grid; gap: 0.9rem; justify-items: start; }
-.feature-project h3 { font: 600 clamp(2rem, 3.2vw, 2.9rem)/1.02 var(--serif); letter-spacing: -0.03em; }
-.feature-project .facts { list-style: none; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0; border-top: 1px solid var(--ink); align-self: stretch; }
-.feature-project .facts li { padding: 0.9rem 0; border-bottom: 1px solid var(--rule); display: grid; gap: 0.1rem; }
-.feature-project .facts li:nth-child(odd) { padding-right: 1rem; }
-.feature-project .facts li:nth-child(even) { padding-left: 1rem; border-left: 1px solid var(--rule); }
-.feature-project .facts b { font: 600 1.9rem/1 var(--serif); letter-spacing: -0.02em; }
-.feature-project .facts span { font-size: 0.9rem; color: var(--muted); }
+.feature-project .body h3 { font: 600 clamp(2rem, 3.2vw, 2.9rem)/1.02 var(--serif); letter-spacing: -0.03em; }
 .links { display: flex; flex-wrap: wrap; gap: 0.6rem 1.4rem; align-items: center; }
 
 .grid4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
@@ -378,8 +370,6 @@ details.faq .answer { padding-bottom: 1rem; display: grid; gap: 0.6rem; color: v
   .numbers ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .numbers li:nth-child(3) { border-left: 0; padding-left: 0; }
   .numbers li:nth-child(n+3) { border-top: 1px solid var(--rule); margin-top: 1rem; }
-  .building ul { grid-template-columns: 1fr; }
-  .building li, .building li + li { grid-template-columns: minmax(9rem, 14rem) minmax(0, 1fr); align-items: baseline; gap: 0.3rem 1.5rem; padding: 0.75rem 0; border-left: 0; border-bottom: 1px solid var(--rule); }
   .foot-top { grid-template-columns: 1fr 1fr; }
   .timeline { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 1.5rem; border-top: 0; }
   .timeline li { border-top: 1.5px solid var(--ink); }
@@ -405,8 +395,7 @@ details.faq .answer { padding-bottom: 1rem; display: grid; gap: 0.6rem; color: v
   .grid4 { grid-template-columns: 1fr; row-gap: 0; }
   .project, .project:nth-child(odd), .project:nth-child(even) { border-left: 0; padding: 1.1rem 0; border-bottom: 1px solid var(--rule); }
   .numbers ul { grid-template-columns: 1fr 1fr; }
-  .building li, .building li + li { grid-template-columns: 1fr; }
-  .feature-project .facts { grid-template-columns: 1fr 1fr; }
+  .building li { grid-template-columns: 1fr; }
   .parts li { grid-template-columns: 1fr; gap: 0.15rem; }
   .foot-top { grid-template-columns: 1fr; }
   .timeline { grid-template-columns: 1fr; }

@@ -110,7 +110,7 @@ content:
       - name: build
         label: What we're building
         type: object
-        description: The short statements under the "Our commons" heading.
+        description: The short statements beside the featured project under "Our commons".
         fields:
           - { name: title, label: Heading, type: string }
           - name: points
@@ -158,13 +158,6 @@ content:
           - { name: page_link, label: Project page link, type: string }
           - { name: site_label, label: Project website link text, type: string }
           - { name: site_link, label: Project website address, type: string }
-          - name: facts
-            label: Facts
-            type: object
-            list: { max: 4 }
-            fields:
-              - { name: figure, label: Number, type: string }
-              - { name: label, label: What it counts, type: string }
       - name: projects
         label: Other projects
         type: object

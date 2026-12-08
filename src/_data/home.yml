@@ -63,15 +63,6 @@ featured:
   page_link: /climbing.html
   site_label: Book a climb at climbingcommons.org
   site_link: https://climbingcommons.org/
-  facts:
-    - figure: 2,000+
-      label: registered climbers
-    - figure: "163"
-      label: active members
-    - figure: "4"
-      label: part-time staff, one more being hired
-    - figure: May 2026
-      label: opened, run by volunteers at first
 projects:
   - name: Housing Commons
     colour: ochre
