@@ -3,6 +3,8 @@ title: "Launching a ‘Climbing commons’: a community-owned climbing centre"
 date: 2023-09-26
 author: "Chikara Shimasaki"
 topic: climbing
+image: "/assets/stories/launching-a-climbing-commons-a-community-owned-climbing-centre/climbing-commons-main.jpg"
+image_alt: "A pile of climbing holds"
 ---
 <p>As well as a core group, there are now groups forming for various sectors of the economy, including housing, energy, land/food/water, community spaces &#8211; and now, climbing! They have a <a href="https://climbingcommons.org/">website</a>, and are looking for venues for a climbing centre. We mentioned this at a public event, and received a comment that this isn&#8217;t really a core part of the economy &#8211; which is true, but a) this could be a &#8216;flagship&#8217; project that could help promote the commons ideas, and b) if people want a climbing centre, then let&#8217;s have one that is owned by the community, rather than leaking money out of the community to corporate shareholders (like the leisure centre). Anyway, over to Chik for more on what the climbing commons group have been up to: </p>
 

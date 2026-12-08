@@ -2,6 +2,9 @@
 <ul class="story-list">
 {%- for story in items %}
   <li>
+    {%- if story.data.image %}
+    <a class="card-pic" href="{{ story.url }}" tabindex="-1" aria-hidden="true"><img src="{{ story.data.image }}" alt="" eleventy:widths="720" eleventy:formats="webp"></a>
+    {%- endif %}
     <span class="kicker">{{ story.data.topic | topicLabel }}</span>
     <h3><a href="{{ story.url }}">{{ story.data.title }}</a></h3>
     <p>{{ story.data.summary or (story.content | excerpt) }}</p>

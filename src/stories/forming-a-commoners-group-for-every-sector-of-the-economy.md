@@ -3,6 +3,8 @@ title: "Forming a ‘commoners’ group for every sector of the economy"
 date: 2023-08-14
 author: "Amrit Sachar"
 topic: stroud
+image: "/assets/stories/forming-a-commoners-group-for-every-sector-of-the-economy/stroud5.jpg"
+image_alt: "A Stroud street hung with flags"
 ---
 <p>This is the latest on our group’s attempts to build the commons economy in Stroud, in a way that can be implemented in other towns, and connected together to&nbsp;build the foundations of a new, commons economy. It covers what we’ve done so far, and how people can get involved.</p>
 

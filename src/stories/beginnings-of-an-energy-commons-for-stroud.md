@@ -3,6 +3,8 @@ title: "Beginnings of an energy commons for Stroud"
 date: 2024-05-21
 author: "Ronan Murphy"
 topic: water-energy
+image: "/assets/stories/beginnings-of-an-energy-commons-for-stroud/ronan-survey-main.jpg"
+image_alt: "Solar panels, a wood-burning stove, an LED bulb and a wind turbine"
 ---
 <p>Dear Stroud commoners and potential commoners,</p>
 

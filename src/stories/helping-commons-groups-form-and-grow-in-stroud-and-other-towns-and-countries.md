@@ -3,6 +3,8 @@ title: "Helping commons groups form and grow in Stroud and other towns (and coun
 date: 2023-12-05
 author: "Dave Darby"
 topic: stroud
+image: "/assets/stories/helping-commons-groups-form-and-grow-in-stroud-and-other-towns-and-countries/stroud-clock-tower.jpg"
+image_alt: "Stroud's clock tower and a quiet street"
 ---
 <p>Commons ideas have gone down well in Stroud and we have thriving groups in various sectors. We’ve been approached by formative groups in several towns in the UK and in other countries.</p>
 

@@ -3,6 +3,8 @@ title: "Making local food production and land commons more viable with procureme
 date: 2025-03-31
 author: "Nick Weir"
 topic: food-land
+image: "/assets/stories/making-local-food-production-and-land-commons-more-viable-with-procurement-hubs/procurement-hubs-main.jpeg"
+image_alt: "A forklift unloading crates of vegetables from a lorry"
 ---
 <p>A group of local people in Stroud are trying to set up a land commons, purchasing land using the &#8216;<a href="https://www.lowimpact.org/categories/economy/use-credit-obligations/">use-credit obligations</a>&#8216; model and renting it to local food producers. The biggest problem is that small, local food producers are having a hard time making ends meet, because small farm incomes are falling, due to supermarkets constantly squeezing farmers/growers, to make food prices cheaper and cheaper. But at the same time, their costs (including housing costs) are continuously rising. This means that small producers find it hard to make a living, so that they can pay rent on land. </p>
 

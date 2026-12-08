@@ -3,6 +3,8 @@ title: "Growing and Feeding: you’re invited to a meeting about food in Stroud"
 date: 2023-12-12
 author: "Nick Weir"
 topic: food-land
+image: "/assets/stories/growing-and-feeding-youre-invited-to-a-meeting-about-food-in-stroud/growingandfeeding.jpeg"
+image_alt: "A bowl of freshly picked radishes, tomatoes and chillies"
 ---
 <p>Nick Weir of Stroud Commons land/food/water group and the <a href="https://openfoodnetwork.org.uk/">Open Food Network</a> would like to invite you to a meeting of growers and distributors to create a pathway for increasing demand, funding, land, sharing equipment, labour and expertise. </p>
 

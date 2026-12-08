@@ -3,6 +3,8 @@ title: "How a new land commons movement can support agroecology"
 date: 2024-04-19
 author: "Michelle Grant"
 topic: food-land
+image: "/assets/stories/how-a-new-land-commons-movement-can-support-agroecology/land-commons-agroecology.jpg"
+image_alt: "A field of long grass with hedges and trees beyond"
 ---
 <p>Michelle Grant is a member of Stroud Commons core group and Stroud Land Commons group. She authored a report on land commons and agroecology as part of an MSc in Sustainable Food and Natural Resources at the Centre for Alternative Technology in Wales – the graduate school for the environment. You can contact Michelle via the Stroud Commons website.</p>
 

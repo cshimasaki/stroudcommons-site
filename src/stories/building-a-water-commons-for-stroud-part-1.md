@@ -3,6 +3,8 @@ title: "Building a water commons for Stroud, Part 1"
 date: 2023-08-25
 author: "Julian Jones"
 topic: water-energy
+image: "/assets/stories/building-a-water-commons-for-stroud-part-1/Julian-willow.png"
+image_alt: "Willow growing in a wet meadow, with a man at work among it"
 ---
 <p>Here’s a summary of part 1 of an interview (see video below for more details – well worth it!) with Julian Jones, a water engineer and distinguished fellow of the Schumacher Institute, who has worked and provided consultancy for water companies, NGOs, the Environment Agency, universities and governments. Julian lives in a village near Stroud, and <a href="/">Stroud Commons</a> are talking with him about building a water commons for Stroud. <a href="/building-a-water-commons-for-stroud-part-2/">Part 2 is here</a>. </p>
 

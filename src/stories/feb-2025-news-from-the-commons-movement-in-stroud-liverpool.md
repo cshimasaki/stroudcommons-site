@@ -3,6 +3,8 @@ title: "Feb 2025 news from the commons movement in Stroud & Liverpool"
 date: 2025-02-08
 author: "Dave Darby"
 topic: stroud
+image: "/assets/stories/feb-2025-news-from-the-commons-movement-in-stroud-liverpool/commons-news-1.png"
+image_alt: "Logos of Stroud Commons, Local Loop Merseyside, Mutual Credit Services and Credit Commons"
 ---
 <p>This is the first monthly news update for what’s happening in the budding commons movement in Stroud and Liverpool, plus Mutual Credit Services and our partners and friends around the UK and the world. If you’d like to get involved in any of these groups, or set up a commons group in your town, or if you’re already part of a commoning group anywhere, and have news to share,&nbsp;<a href="https://stroudcommons.org/contact/">let us know</a>.&nbsp;</p>
 

@@ -3,6 +3,8 @@ title: "Affordable climbing as a commons: Chik Shimasaki of Climbing Commons"
 date: 2024-12-09
 author: "Chikara Shimasaki"
 topic: climbing
+image: "/assets/stories/affordable-climbing-as-a-commons-chik-shimasaki-of-climbing-commons/affordable-climbing-commons.jpg"
+image_alt: "Chikara Shimasaki, with the title Affordable climbing as a commons"
 ---
 <p>Today we&#8217;re talking with Chikara Shimasaki, who&#8217;s building a climbing commons in Stroud, and will provide information for anyone wanting to do it in their own towns. </p>
 

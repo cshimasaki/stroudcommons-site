@@ -59,6 +59,16 @@ content:
         label: Summary (optional)
         type: text
         description: One or two sentences for story lists. Leave empty to use the start of the first paragraph.
+      - name: image
+        label: Main picture
+        type: image
+        description: Shown at the top of the article and beside it in article lists. Landscape pictures work best. Big photos are resized automatically.
+        options:
+          path: src/assets/uploads
+      - name: image_alt
+        label: Picture description
+        type: string
+        description: A few words describing the picture, for people who can't see it. For example "Volunteers building the climbing wall".
       - name: draft
         label: Draft
         type: boolean

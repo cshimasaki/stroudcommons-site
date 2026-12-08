@@ -3,6 +3,8 @@ title: "Climbing commons is opening: come to the launch party"
 date: 2026-05-26
 author: "Chikara Shimasaki"
 topic: climbing
+image: "/assets/stories/climbing-commons-is-opening-come-to-the-launch-party/climbing-launch.jpg"
+image_alt: "Inside the climbing centre: white walls covered in coloured holds"
 ---
 <h3>The long wait is nearly over! Here&#8217;s what&#8217;s coming next.</h3>
 

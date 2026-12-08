@@ -3,6 +3,8 @@ title: "Stroud Housing Commons: latest news, Jun 2024"
 date: 2024-05-31
 author: "Amrit Sachar"
 topic: housing
+image: "/assets/stories/stroud-housing-commons-latest-news-jun-2024/horns-rd.jpg"
+image_alt: "A red-brick Victorian house"
 ---
 <p>We&#8217;re building a housing commons in Stroud, and recording everything so that it&#8217;s replicable in any town. We&#8217;re finalising our partnership agreement, after which we&#8217;ll put the first house in the commons. Here&#8217;s where we&#8217;re at. We&#8217;ll be upgrading the website soon, and adding sections for housing, climbing, land and energy.</p>
 

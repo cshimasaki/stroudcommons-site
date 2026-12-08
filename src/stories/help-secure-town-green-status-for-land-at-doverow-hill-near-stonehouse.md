@@ -3,6 +3,8 @@ title: "Help secure ‘town green’ status for land at Doverow Hill, near Stone
 date: 2024-05-02
 author: "Nick Weir"
 topic: food-land
+image: "/assets/stories/help-secure-town-green-status-for-land-at-doverow-hill-near-stonehouse/verney-fields.jpg"
+image_alt: "The view across the Stroud valleys from Doverow Hill"
 ---
 <p>Please can you help in supporting an application to secure Town Green status for a patch of land at the top of Doverow Hill between Ebley, Stonehouse and Westrip.  If you want to support this too there&#8217;s a 2-minute survey to fill in &#8211; see below.</p>
 

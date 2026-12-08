@@ -3,6 +3,8 @@ title: "Climbing is coming to Stroud! Latest news"
 date: 2024-06-21
 author: "Chikara Shimasaki"
 topic: climbing
+image: "/assets/stories/climbing-is-coming-to-stroud-latest-news/climbing-latest-jun-24.jpg"
+image_alt: "A climbing room with orange walls and a red floor"
 ---
 <p>There&#8217;s been further progress behind the scenes. Here&#8217;s the latest.</p>
 

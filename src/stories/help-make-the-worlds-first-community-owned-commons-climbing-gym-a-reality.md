@@ -3,6 +3,8 @@ title: "Help make the world’s first community-owned, commons climbing gym a re
 date: 2025-05-17
 author: "Chikara Shimasaki"
 topic: climbing
+image: "/assets/stories/help-make-the-worlds-first-community-owned-commons-climbing-gym-a-reality/climbing-may.jpg"
+image_alt: "A design drawing of the climbing centre's bouldering wall"
 ---
 <p>The world&#8217;s first community-owned, commons climbing gym is getting closer to reality. It will be a flagship for the commons models (around finance, governance, asset locking and federation) that we&#8217;re trialling in Stroud. We&#8217;ve launched our crowdfunding through Spacehive with up to £10k match funding by the District Council. Share widely and let&#8217;s reach our target! </p>
 

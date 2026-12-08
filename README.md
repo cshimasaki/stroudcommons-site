@@ -16,6 +16,7 @@ Saving makes a change in this repository, and GitHub rebuilds and republishes th
 Tips for articles:
 
 - To show a YouTube video, paste its link on a line of its own.
+- Give each article a **Main picture** and a short **Picture description**. The picture goes at the top of the article and beside it in article lists. If the same picture is already in the article text, it isn't shown twice.
 - Upload photos straight from a phone or camera. The site shrinks big photos automatically.
 - An article's web address is made from its title when it's first saved, and doesn't change after that.
 - Some older articles have photo captions, which the editor may show as a block of HTML code. Leave it as it is, or edit just the caption text inside it.
@@ -57,7 +58,7 @@ If the site moves to its own domain, nothing needs changing here: the build pick
 
 The 34 Stroud posts from the old blog were imported in December 2026. Posts about the wider movement were left out: that writing now lives on the Growing the Commons blog.
 
-The 27 speaker photos in "Come to the Festival of Commoning in Stroud, Sep 12 & 13" (2025) couldn't be imported because the old festival site is offline.
+Each article's main picture is its featured image from the old blog. The old festival site is offline, so the 27 speaker photos in "Come to the Festival of Commoning in Stroud, Sep 12 & 13" (2025) were recovered from the Internet Archive.
 
 ## Latest Growing the Commons posts
 

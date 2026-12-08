@@ -3,6 +3,8 @@ title: "Free sociocracy training for community activists, Nov 19, Trinity Rooms"
 date: 2023-11-14
 author: "Sue Bell"
 topic: stroud
+image: "/assets/stories/free-sociocracy-training-for-community-activists-nov-19-trinity-rooms/sue-sociocracy.jpg"
+image_alt: "Many hands stacked together"
 ---
 <p>This workshop (Trinity Rooms, Nov 19, 3-7pm) is primarily for people working on various aspects of Stroud Commons, but we&#8217;ve opened it up to anyone working to build community resilience &#8211; first come, first served. </p>
 

@@ -3,6 +3,8 @@ title: "Festival of Commoning, Stroud, Sep 2024: tickets now on sale"
 date: 2024-07-19
 author: "Dil Green"
 topic: festival
+image: "/assets/stories/festival-of-commoning-stroud-sep-2024-tickets-now-on-sale/festival-main.png"
+image_alt: "Festival of Commoning, 13 to 14 September, Stroud: conference, exhibition, speakers, workshops, comedy, arts, ceilidh and music"
 ---
 <p>Tickets for the Festival of Commoning are now on sale. </p>
 

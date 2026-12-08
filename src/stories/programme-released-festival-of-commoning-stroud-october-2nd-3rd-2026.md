@@ -3,6 +3,8 @@ title: "Programme released: Festival of Commoning, Stroud, October 2nd & 3rd 202
 date: 2026-08-16
 author: "Amrit Sachar"
 topic: festival
+image: "/assets/stories/programme-released-festival-of-commoning-stroud-october-2nd-3rd-2026/FoC_A5AdvertisingFlyer_2-1083x1536.png"
+image_alt: "Festival of Commoning flyer: Friday 2 and Saturday 3 October, tickets on sale now"
 ---
 <p><a href="https://www.festivalofcommoning.org/team">By Amrit Sachar and Louise Romain, Festival Organisers</a></p>
 

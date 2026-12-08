@@ -3,6 +3,8 @@ title: "Come to the third Festival of Commoning, in Stroud, Oct 2-3, 2026"
 date: 2026-07-12
 author: "Dave Darby"
 topic: festival
+image: "/assets/stories/come-to-the-third-festival-of-commoning-in-stroud-oct-2-3-2026/st-laurence-church.jpg"
+image_alt: "Inside St Laurence Church, Stroud"
 ---
 <blockquote>
 <p><em>In an age defined by division, inequality, and a deep-seated sense of isolation, the concept of “commoning” feels less like an archaic tradition and more like a radical, necessary blueprint for the future. It’s a powerful idea that reclaims the principle that some things – land, resources, community – should be ours to share, protect, and manage together. This October, the town of Stroud in the UK will become a vibrant hub for this idea, hosting the Festival of Commoning 2026 under the fitting theme, <strong>“Common Ground: Healing Divides.”</strong></em></p>

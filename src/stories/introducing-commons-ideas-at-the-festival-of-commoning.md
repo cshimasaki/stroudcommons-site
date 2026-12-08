@@ -3,6 +3,8 @@ title: "Introducing commons ideas at the Festival of Commoning"
 date: 2024-08-29
 author: "Dave Darby"
 topic: festival
+image: "/assets/stories/introducing-commons-ideas-at-the-festival-of-commoning/own-it-together.png"
+image_alt: "Own it together. Make it affordable. Keep it forever. Join the Commons Movement"
 ---
 <p>At the <a href="https://festival-of-commoning.org/">Festival of Commoning</a> (Sep 13-14, in Stroud), our Stroud Commons group has a one-hour slot on the Saturday morning (10am, Trinity Rooms). I’m going to give an overview of commons ideas, and there will be representatives of the housing, land, energy and climbing groups to talk about what’s happening in their groups. Then there&#8217;ll be half an hour for questions.</p>
 

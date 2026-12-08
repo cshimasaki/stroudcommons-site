@@ -3,6 +3,8 @@ title: "Starting a commons group in Stroud"
 date: 2023-05-19
 author: "Dave Darby"
 topic: stroud
+image: "/assets/stories/starting-a-commons-group-in-stroud/commoning.jpg"
+image_alt: "A mosaic mural of a crowd of people"
 ---
 <p>The commons economy isn’t going to build itself. So a group of us in Stroud have come together to help build commons infrastructure here, and to document what happens so that it can be implemented in other towns too. Software now exists so that commons groups in different towns and regions can be connected to build the foundations of a national, and then global, commons economy (but with each community retaining autonomy).</p>
 

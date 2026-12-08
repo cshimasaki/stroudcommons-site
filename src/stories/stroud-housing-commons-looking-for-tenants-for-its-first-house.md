@@ -3,6 +3,8 @@ title: "Stroud Housing Commons looking for tenants for its first house"
 date: 2024-11-21
 author: "Amrit Sachar"
 topic: housing
+image: "/assets/stories/stroud-housing-commons-looking-for-tenants-for-its-first-house/housing-commons-first-house.jpeg"
+image_alt: "The Housing Commons' first house, a red-brick terrace"
 ---
 <p>At Stroud Housing Commons, we&#8217;re looking for a tenant for our first house – and you can add yourself to the waiting list for future commons houses.</p>
 

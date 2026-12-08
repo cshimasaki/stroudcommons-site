@@ -3,6 +3,8 @@ title: "Reports from this year’s Festival of Commoning in Stroud"
 date: 2025-11-04
 author: "Katja Durrani"
 topic: festival
+image: "/assets/stories/reports-from-this-years-festival-of-commoning-in-stroud/festival2025.jpg"
+image_alt: "A speaker addressing a packed hall at the festival"
 ---
 <h2>A brief review of the festival by Katja Durrani of Bristol Commons</h2>
 

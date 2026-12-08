@@ -3,6 +3,8 @@ title: "We’re putting our house into the ‘commons’ – Follow our progress
 date: 2023-05-19
 author: "Dave Darby"
 topic: housing
+image: "/assets/stories/were-putting-our-house-into-the-commons-follow-our-progress/pexels-maria-orlova-4913427.jpg"
+image_alt: "A row of tall old townhouses"
 ---
 <p>Housing is the ‘rock’ on which the commons economy can be built. Everybody needs it, it’s non-technical and it’s in a mess.</p>
 

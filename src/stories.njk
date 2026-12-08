@@ -34,6 +34,9 @@ proto: Articles imported from the old blog, December 2026.
           <time datetime="{{ story.date | isoDate }}">{{ story.date | niceDate }}</time>
           <div><a href="{{ story.url }}">{{ story.data.title }}</a><p>{{ story.data.summary or (story.content | excerpt) }}</p><span class="by">{{ story.data.author }}</span></div>
           <span class="topic">{{ story.data.topic | topicLabel }}</span>
+          {%- if story.data.image %}
+          <a class="row-pic" href="{{ story.url }}" tabindex="-1" aria-hidden="true"><img src="{{ story.data.image }}" alt="" eleventy:widths="400" eleventy:formats="webp"></a>
+          {%- endif %}
         </li>
         {%- endfor %}
         </ul>

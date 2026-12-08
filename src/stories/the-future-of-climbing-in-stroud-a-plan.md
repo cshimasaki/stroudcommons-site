@@ -3,6 +3,8 @@ title: "The future of climbing in Stroud: a plan"
 date: 2024-05-14
 author: "Chikara Shimasaki"
 topic: climbing
+image: "/assets/stories/the-future-of-climbing-in-stroud-a-plan/8a5c7ff1-efac-47f9-a87c-a322af946284-1320x743.jpeg"
+image_alt: "A design drawing of the climbing centre, with orange walls and a red floor"
 ---
 <p><em><strong>We have put together a plan for a climbing gym in Stroud that we think we could feasibly crowdfund, build and operate on a community-run basis. We now need feedback from the</strong></em> <em><strong>community</strong>:</em></p>
 

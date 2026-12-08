@@ -3,6 +3,8 @@ title: "Solving the housing crisis via the commons, Part 2: the Housing Commons"
 date: 2024-07-27
 author: "Dil Green"
 topic: housing
+image: "/assets/stories/solving-the-housing-crisis-via-the-commons-part-2-the-housing-commons/housing-commons-speed.jpg"
+image_alt: "A hand dropping a coin into a model house"
 ---
 <p>This is Part 2 of a two-parter, about how the housing crisis causes debt-bondage and wage-slavery, and how the housing Commons can release people from debt and give them freedom to do what they know needs to be done.</p>
 

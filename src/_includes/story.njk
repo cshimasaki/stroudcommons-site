@@ -13,6 +13,10 @@ layout: base.njk
     </header>
     <div class="wrap">
       <div class="story-body">
+      {#- The article's picture, unless the same picture is already in the text. -#}
+      {%- if image and not (image in content) %}
+        <figure class="story-picture"><img src="{{ image }}" alt="{{ image_alt }}" eleventy:widths="1200" eleventy:formats="webp" loading="eager" fetchpriority="high"></figure>
+      {%- endif %}
 {{ content | safe }}
       </div>
     </div>
@@ -28,13 +32,4 @@ layout: base.njk
     </div>
   </section>
 {% endif %}
-  <section class="gtc gtc-slim" aria-label="Growing the Commons">
-    <div class="wrap">
-      <div class="gtc-intro">
-        <span class="kicker">Beyond Stroud</span>
-        <h2>More on the commons, most weeks</h2>
-        <p>Growing the Commons publishes writing on community ownership of housing, land, energy, money and more, from Stroud and well beyond.</p>
-      </div>
-      <a class="btn" href="https://growingcommons.substack.com/">Read Growing the Commons</a>
-    </div>
-  </section>
+{% include "gtc-band.njk" %}

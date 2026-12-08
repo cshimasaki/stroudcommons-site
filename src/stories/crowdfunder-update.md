@@ -3,6 +3,8 @@ title: "Climbing commons crowdfunder update"
 date: 2024-05-24
 author: "Chikara Shimasaki"
 topic: climbing
+image: "/assets/stories/crowdfunder-update/364124252_845492807094306_8150978665658991742_n.jpg"
+image_alt: "A tall bouldering wall covered in colourful holds"
 ---
 <p>Firstly, THANK YOU! The level of support and enthusiasm shown over the last 5 days speaks volumes. We want to make climbing affordable and accessible for more people in Stroud and your support to date has got this idea off the ground.</p>
 

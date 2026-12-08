@@ -3,6 +3,8 @@ title: "Green light for the UK’s first commons-owned climbing centre – in St
 date: 2025-03-24
 author: "Chikara Shimasaki"
 topic: climbing
+image: "/assets/stories/green-light-for-the-uks-first-commons-owned-climbing-centre-in-stroud/climbing-commons-green-light.png"
+image_alt: "Climbers spotting someone on an outdoor boulder"
 ---
 <p>Some exciting news to start the year for climbers and commoners. The UK&#8217;s first <a href="https://stroudcommons.org/climbing-commons/">climbing commons</a>, in Stroud, has finalised a deal with a location in Stroud, and if all goes well, there should be a commons/community-owned climbing centre opening in the summer.</p>
 

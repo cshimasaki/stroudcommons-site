@@ -3,6 +3,8 @@ title: "What happened at the first ‘Festival of Commoning’ in Stroud, Sep 13
 date: 2024-10-05
 author: "Laura James"
 topic: festival
+image: "/assets/stories/what-happened-at-the-first-festival-of-commoning-in-stroud-sep-13-14/festival-main.jpeg"
+image_alt: "People at tables in a hall decorated with bunting"
 ---
 <p>So, the first &#8216;Festival of Commoning&#8217; happened in Stroud on Sep 13 &amp; 14. This is a short report from one festival-goer, <a href="https://www.lbj.org.uk/">Dr Laura James</a>. Next week, we&#8217;ll post a round-up by festival organisers, with thoughts, invitations for next year, more images and videos of presentations.</p>
 

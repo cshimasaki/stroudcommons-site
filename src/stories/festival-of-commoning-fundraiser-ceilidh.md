@@ -3,6 +3,8 @@ title: "Festival of Commoning Fundraiser Ceilidh!"
 date: 2025-04-15
 author: "Chikara Shimasaki"
 topic: festival
+image: "/assets/stories/festival-of-commoning-fundraiser-ceilidh/Copy-of-89x133_QuarterPageAdvert_Illustrator.ai-1-699x1024.png"
+image_alt: "Poster for the Festival of Commoning fundraiser ceilidh, Friday 13th June"
 ---
 <p><strong>Dance, Connect, and Celebrate at the Festival of Commoning Fundraiser Ceilidh – Friday, 13th June</strong> <strong>at Lansdown Hall in Stroud. </strong></p>
 

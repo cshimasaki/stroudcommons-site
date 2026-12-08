@@ -3,6 +3,8 @@ title: "Festival of Commoning, Stroud, Sep 13-15, 2024"
 date: 2024-03-13
 author: "Dil Green"
 topic: festival
+image: "/assets/stories/festival-of-commoning-stroud-sep-13-15-2024/commons-festival-main.jpg"
+image_alt: "Festival of Commoning artwork: a circle of hands, tools and crops"
 ---
 <p>A Festival of Commoning in the UK: Stroud, September 13/14/15 2024</p>
 

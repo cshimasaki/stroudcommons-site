@@ -3,6 +3,8 @@ title: "Time-lapse: world’s first community-owned commons climbing gym (in Str
 date: 2025-12-19
 author: "Chikara Shimasaki"
 topic: climbing
+image: "/assets/stories/time-lapse-worlds-first-community-owned-commons-climbing-gym-in-stroud-is-close-to-reality/maxresdefault.jpg"
+image_alt: "Builders inside the climbing centre during construction"
 ---
 <p>The world’s first community-owned,<a href="https://stroudcommons.org/climbing-commons/">&nbsp;commons climbing gym</a>&nbsp;is soon to be opened to the public. It will be a flagship for commons models (around finance, governance, asset locking and federation) that are being trialled in Stroud, UK. Here’s an update by Chik Shimasaki who brought together the Climbing Commons team in Stroud.</p>
 
