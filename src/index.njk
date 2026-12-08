@@ -23,17 +23,6 @@ description: "Stroud Commons: things Stroud owns, runs and keeps together. A cli
     </div>
   </section>
 
-  <section class="numbers" aria-label="Stroud Commons in numbers">
-    <div class="wrap">
-      <ul>
-      {%- for n in home.numbers %}
-        <li><b>{{ n.figure }}</b><span>{{ n.label }}</span></li>
-      {%- endfor %}
-      </ul>
-      <p class="asof">Figures updated {{ home.numbers_updated }}.</p>
-    </div>
-  </section>
-
   <section class="section" id="commons" aria-labelledby="commons-title">
     <div class="wrap">
       <div class="section-head">
@@ -82,6 +71,10 @@ description: "Stroud Commons: things Stroud owns, runs and keeps together. A cli
 
   <section class="band" id="needed" aria-labelledby="needed-title">
     <div class="wrap">
+      <div class="section-head">
+        <h2 id="needed-title">What's needed now</h2>
+        <p>Ways to help Stroud's commons right now, from an hour of your time to an investment.</p>
+      </div>
 {% set s = home.spotlight %}
       <div class="spotlight">
         {%- if s.image %}
@@ -89,7 +82,7 @@ description: "Stroud Commons: things Stroud owns, runs and keeps together. A cli
         {%- endif %}
         <div class="body">
           <span class="kicker">{{ s.kicker }}</span>
-          <h2 id="needed-title">{{ s.title }}</h2>
+          <h3>{{ s.title }}</h3>
           <p>{{ s.text }}</p>
           {%- if s.button_link %}
           <a class="btn{% if s.button_link | isExternal %} ext{% endif %}" href="{{ s.button_link }}">{{ s.button_label }}</a>
@@ -128,6 +121,18 @@ description: "Stroud Commons: things Stroud owns, runs and keeps together. A cli
         <p>News and longer reads from the people building Stroud's commons. <a href="/stories.html">All stories</a></p>
       </div>
       {% set items = collections.stories | limit(3) %}{% include "story-cards.njk" %}
+    </div>
+  </section>
+
+  <section class="numbers" aria-labelledby="numbers-title">
+    <div class="wrap">
+      <h2 class="kicker numbers-title" id="numbers-title">Stroud Commons in numbers</h2>
+      <ul>
+      {%- for n in home.numbers %}
+        <li><b>{{ n.figure }}</b><span>{{ n.label }}</span></li>
+      {%- endfor %}
+      </ul>
+      <p class="asof">Figures updated {{ home.numbers_updated }}.</p>
     </div>
   </section>
 

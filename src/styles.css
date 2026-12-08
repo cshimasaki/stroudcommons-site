@@ -77,6 +77,8 @@ figcaption { font-size: 0.8rem; color: var(--muted); line-height: 1.4; margin-to
 .numbers b { font: 600 clamp(2.2rem, 3.6vw, 3.3rem)/1 var(--serif); letter-spacing: -0.03em; font-variant-numeric: lining-nums tabular-nums; }
 .numbers span { font-size: 0.95rem; color: var(--muted); line-height: 1.4; max-width: 24ch; }
 .numbers .asof { margin-top: 0.9rem; font-size: 0.8rem; color: var(--muted); }
+.numbers .numbers-title { margin-bottom: 0.9rem; }
+.numbers + .section .wrap, .hero + .section .wrap { border-top: 1px solid var(--ink); }
 
 /* Section shell */
 .section .wrap { padding-block: clamp(2.75rem, 5vw, 5rem); }
@@ -121,7 +123,7 @@ figcaption { font-size: 0.8rem; color: var(--muted); line-height: 1.4; margin-to
 .spotlight { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: clamp(1.5rem, 4.5vw, 4.5rem); align-items: center; padding-bottom: clamp(2rem, 3.5vw, 3rem); }
 .spotlight img { width: 100%; border: 1px solid var(--rule); }
 .spotlight .body { display: grid; gap: 1rem; justify-items: start; }
-.spotlight h2 { max-width: 16ch; }
+.spotlight h3 { font: 600 clamp(1.7rem, 2.7vw, 2.5rem)/1.08 var(--serif); letter-spacing: -0.025em; max-width: 18ch; }
 .filters { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-bottom: 1.1rem; }
 .filter { font: 600 0.88rem/1 var(--sans); padding: 0.55rem 0.9rem; border-radius: 999px; border: 1.5px solid var(--ink); background: transparent; color: var(--ink); cursor: pointer; }
 .filter[aria-pressed="true"] { background: var(--ink); color: var(--sand); }

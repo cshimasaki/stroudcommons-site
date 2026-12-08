@@ -151,7 +151,7 @@ content:
         label: "What's needed now: main ask"
         type: object
         fields:
-          - { name: kicker, label: Small heading, type: string }
+          - { name: kicker, label: Small heading, type: string, description: "Usually the name of the project asking." }
           - { name: title, label: Heading, type: string }
           - { name: text, label: Text, type: text }
           - { name: image, label: Picture, type: image, options: { path: src/assets/uploads } }
