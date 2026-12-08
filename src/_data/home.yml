@@ -19,7 +19,7 @@ numbers_updated: December 2026
 
 featured:
   name: Climbing Commons
-  status: open
+  colour: green
   status_label: Open
   text: A bouldering gym at Brimscombe Mill with solidarity pricing, built so that climbing in Stroud doesn't mean a drive to Cheltenham. Schools, Scout groups and a mums-and-babies group all climb here every week. Next, the gym moves into full community ownership.
   page_link: /climbing.html
@@ -37,25 +37,25 @@ featured:
 
 projects:
   - name: Housing Commons
-    status: launching
+    colour: ochre
     status_label: Launching
     text: Homes bought without debt, let at fair rents and never sold on. The first house is being finalised.
     link_label: Ask about housing
     link: /contact.html?about=housing
   - name: Tiny House Commons
-    status: forming
+    colour: blue
     status_label: Forming
     text: Moveable homes for trainee growers on local farms, and a workshop where tradespeople teach young people to build them.
     link_label: How you can help
     link: "#needed"
   - name: Festival of Commoning
-    status: annual
+    colour: red
     status_label: Every October
     text: Two days of talks, workshops, music and shared meals. The films from all three festivals are free to watch.
     link_label: Festival website
     link: https://www.festivalofcommoning.org/
   - name: Commons Lab
-    status: research
+    colour: grey
     status_label: Research
     text: Research, toolkits and playbooks that help commons projects start, grow and trade with one another.
     link_label: Commons Lab website

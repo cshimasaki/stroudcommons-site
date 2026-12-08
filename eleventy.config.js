@@ -76,6 +76,12 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("withTopic", (items, topic) => items.filter((i) => i.data.topic === topic));
   eleventyConfig.addFilter("without", (items, url) => items.filter((i) => i.url !== url));
   eleventyConfig.addFilter("limit", (items, n) => (items || []).slice(0, n));
+  // A project's colour (green, ochre, blue, red or grey), looked up by name in the homepage's project list.
+  eleventyConfig.addFilter("projectColour", (name, home) => {
+    const key = String(name || "").trim().toLowerCase();
+    const projects = [home?.featured, ...(home?.projects || [])].filter(Boolean);
+    return projects.find((p) => String(p.name || "").trim().toLowerCase() === key)?.colour || "";
+  });
   eleventyConfig.addFilter("isExternal", (url) => /^https?:/.test(url || ""));
   // Plain text from the editor, with a blank line between paragraphs, as HTML paragraphs.
   eleventyConfig.addFilter("paragraphs", (text) => String(text || "").split(/\n\s*\n/).map((p) => p.trim()).filter(Boolean)

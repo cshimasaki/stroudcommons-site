@@ -102,16 +102,17 @@ content:
         type: object
         fields:
           - { name: name, label: Name, type: string }
-          - name: status
-            label: Badge colour
+          - name: colour
+            label: Colour
             type: select
+            description: "The project's colour: its dot here, and the colour of its asks under What's needed now."
             options:
               values:
-                - { value: open, label: Green (open) }
-                - { value: launching, label: Launching }
-                - { value: forming, label: Forming }
-                - { value: annual, label: Annual }
-                - { value: research, label: Research }
+                - { value: green, label: Green }
+                - { value: ochre, label: Ochre }
+                - { value: blue, label: Blue }
+                - { value: red, label: Red }
+                - { value: grey, label: Grey }
           - { name: status_label, label: Badge text, type: string }
           - { name: text, label: Description, type: text }
           - { name: page_link, label: Project page link, type: string }
@@ -130,16 +131,17 @@ content:
         list: true
         fields:
           - { name: name, label: Name, type: string, required: true }
-          - name: status
-            label: Badge colour
+          - name: colour
+            label: Colour
             type: select
+            description: "The project's colour: its dot here, and the colour of its asks under What's needed now."
             options:
               values:
-                - { value: open, label: Green (open) }
-                - { value: launching, label: Launching }
-                - { value: forming, label: Forming }
-                - { value: annual, label: Annual }
-                - { value: research, label: Research }
+                - { value: green, label: Green }
+                - { value: ochre, label: Ochre }
+                - { value: blue, label: Blue }
+                - { value: red, label: Red }
+                - { value: grey, label: Grey }
           - { name: status_label, label: Badge text, type: string }
           - { name: text, label: Description, type: text }
           - { name: link_label, label: Link text, type: string }
@@ -151,7 +153,7 @@ content:
         label: "What's needed now: main ask"
         type: object
         fields:
-          - { name: kicker, label: Small heading, type: string, description: "Usually the name of the project asking." }
+          - { name: kicker, label: Small heading, type: string, description: "Usually the name of the project asking. A project name from Our commons also brings that project's colour." }
           - { name: title, label: Heading, type: string }
           - { name: text, label: Text, type: text }
           - { name: image, label: Picture, type: image, options: { path: src/assets/uploads } }
@@ -178,7 +180,7 @@ content:
       - { name: text, label: Text, type: text }
       - { name: link_label, label: Link text, type: string }
       - { name: link, label: Link address, type: string, description: "A web address, or /contact.html?about=housing to open the contact form with a topic picked (topic codes are on the Contact page)." }
-      - { name: project, label: Project, type: string }
+      - { name: project, label: Project, type: string, description: "The project's name exactly as it appears under Our commons, so the ask takes that project's colour." }
       - name: until
         label: End date
         type: date

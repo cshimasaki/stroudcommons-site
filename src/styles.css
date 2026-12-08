@@ -85,15 +85,19 @@ figcaption { font-size: 0.8rem; color: var(--muted); line-height: 1.4; margin-to
 .section + .section .wrap { border-top: 1px solid var(--ink); }
 .section-head { display: flex; justify-content: space-between; align-items: end; gap: 1rem 2rem; flex-wrap: wrap; margin-bottom: clamp(1.4rem, 2.5vw, 2.2rem); }
 .section-head p { max-width: 46ch; color: var(--muted); }
+.section-head.stacked { display: grid; justify-content: start; gap: 0.8rem; }
 
 /* Status labels */
-.status { display: inline-flex; align-items: center; gap: 0.4rem; font: 650 0.74rem/1 var(--sans); letter-spacing: 0.09em; text-transform: uppercase; }
+.status { display: inline-flex; align-items: center; gap: 0.4rem; font: 650 0.74rem/1 var(--sans); letter-spacing: 0.09em; text-transform: uppercase; color: var(--project, var(--muted)); }
 .status::before { content: ""; width: 0.55rem; height: 0.55rem; border-radius: 50%; background: currentColor; }
-.status.open { color: var(--moss); }
-.status.launching { color: var(--ochre); }
-.status.forming { color: var(--river); }
-.status.annual { color: var(--red); }
-.status.research { color: var(--muted); }
+/* Project colours, set per project in the editor and shared by its asks */
+.c-green { --project: var(--moss); }
+.c-ochre { --project: var(--ochre); }
+.c-blue { --project: var(--river); }
+.c-red { --project: var(--red); }
+.c-grey { --project: var(--muted); }
+.proj { display: inline-flex; align-items: center; gap: 0.4rem; }
+.proj::before { content: ""; flex: none; width: 0.55rem; height: 0.55rem; border-radius: 50%; background: var(--project, var(--ink)); }
 
 /* Featured project */
 .feature-project { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: clamp(1.5rem, 4vw, 4rem); padding-bottom: clamp(1.6rem, 3vw, 2.4rem); border-bottom: 1px solid var(--rule); align-items: start; }
@@ -128,14 +132,9 @@ figcaption { font-size: 0.8rem; color: var(--muted); line-height: 1.4; margin-to
 .filter { font: 600 0.88rem/1 var(--sans); padding: 0.55rem 0.9rem; border-radius: 999px; border: 1.5px solid var(--ink); background: transparent; color: var(--ink); cursor: pointer; }
 .filter[aria-pressed="true"] { background: var(--ink); color: var(--sand); }
 .asks { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17.5rem), 1fr)); gap: 0.9rem; }
-.ask { background: var(--paper); border: 1px solid var(--rule); border-top: 3px solid var(--ink); padding: 1rem 1.1rem 1.1rem; display: grid; gap: 0.5rem; align-content: start; min-width: 0; }
-.ask[data-kind="give"] { border-top-color: var(--red); }
-.ask[data-kind="invest"] { border-top-color: var(--ochre); }
-.ask[data-kind="volunteer"] { border-top-color: var(--moss); }
-.ask .kind { font: 650 0.72rem/1 var(--sans); letter-spacing: 0.1em; text-transform: uppercase; }
-.ask[data-kind="give"] .kind { color: var(--red); }
-.ask[data-kind="invest"] .kind { color: var(--ochre); }
-.ask[data-kind="volunteer"] .kind { color: var(--moss); }
+.ask { background: var(--paper); border: 1px solid var(--rule); border-top: 4px solid var(--project, var(--ink)); padding: 1rem 1.1rem 1.1rem; display: grid; gap: 0.5rem; align-content: start; min-width: 0; }
+.ask .kind { font: 650 0.72rem/1 var(--sans); letter-spacing: 0.1em; text-transform: uppercase; color: var(--project, var(--ink)); }
+.ask .meta .proj { color: var(--ink); font-weight: 600; }
 .ask h3 { font-size: 1.12rem; }
 .ask p { font-size: 0.93rem; color: var(--muted); line-height: 1.45; }
 .ask .meta { font-size: 0.8rem; color: var(--muted); display: flex; justify-content: space-between; gap: 0.5rem; flex-wrap: wrap; border-top: 1px solid var(--rule); padding-top: 0.55rem; margin-top: 0.2rem; }

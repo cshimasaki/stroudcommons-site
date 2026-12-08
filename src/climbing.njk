@@ -12,7 +12,7 @@ proto: This is the template every project page would follow.
   <section class="p-hero" aria-labelledby="p-title">
     <div class="wrap">
       <div class="body">
-        <span class="status open">{{ c.status_label }}</span>
+        <span class="status c-{{ ("Climbing Commons" | projectColour(home)) or "green" }}">{{ c.status_label }}</span>
         <h1 id="p-title">Climbing Commons</h1>
         <p class="lede">{{ c.lede }}</p>
         <div class="actions">

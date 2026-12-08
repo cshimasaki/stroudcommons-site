@@ -32,7 +32,7 @@ description: "Stroud Commons: things Stroud owns, runs and keeps together. A cli
 {% set f = home.featured %}
       <article class="feature-project">
         <div class="body">
-          <span class="status {{ f.status }}">{{ f.status_label }}</span>
+          <span class="status c-{{ f.colour }}">{{ f.status_label }}</span>
           <h3>{{ f.name }}</h3>
           <p>{{ f.text }}</p>
           <div class="links">
@@ -50,7 +50,7 @@ description: "Stroud Commons: things Stroud owns, runs and keeps together. A cli
       <div class="grid4">
       {%- for p in home.projects %}
         <article class="project">
-          <span class="status {{ p.status }}">{{ p.status_label }}</span>
+          <span class="status c-{{ p.colour }}">{{ p.status_label }}</span>
           <h3>{{ p.name }}</h3>
           <p>{{ p.text }}</p>
           {%- if p.link %}
@@ -71,7 +71,7 @@ description: "Stroud Commons: things Stroud owns, runs and keeps together. A cli
 
   <section class="band" id="needed" aria-labelledby="needed-title">
     <div class="wrap">
-      <div class="section-head">
+      <div class="section-head stacked">
         <h2 id="needed-title">What's needed now</h2>
         <p>Ways to help Stroud's commons right now, from an hour of your time to an investment.</p>
       </div>
@@ -81,7 +81,8 @@ description: "Stroud Commons: things Stroud owns, runs and keeps together. A cli
         <img src="{{ s.image }}" alt="{{ s.image_alt }}">
         {%- endif %}
         <div class="body">
-          <span class="kicker">{{ s.kicker }}</span>
+          {%- set sc = s.kicker | projectColour(home) %}
+          <span class="kicker{% if sc %} proj c-{{ sc }}{% endif %}">{{ s.kicker }}</span>
           <h3>{{ s.title }}</h3>
           <p>{{ s.text }}</p>
           {%- if s.button_link %}
@@ -98,14 +99,15 @@ description: "Stroud Commons: things Stroud owns, runs and keeps together. A cli
       </div>
       <ul class="asks">
       {%- for a in asks %}
-        <li class="ask" data-kind="{{ a.kind }}"{% if a.until %} data-until="{{ a.until | isoDate }}"{% endif %}>
+        {%- set ac = a.project | projectColour(home) %}
+        <li class="ask{% if ac %} c-{{ ac }}{% endif %}" data-kind="{{ a.kind }}"{% if a.until %} data-until="{{ a.until | isoDate }}"{% endif %}>
           <span class="kind">{{ a.kind | capitalize }}</span>
           <h3>{{ a.title }}</h3>
           <p>{{ a.text }}</p>
           {%- if a.link %}
           <a{% if a.link | isExternal %} class="ext"{% endif %} href="{{ a.link }}">{{ a.link_label or "Find out more" }}</a>
           {%- endif %}
-          <div class="meta"><span>{{ a.project }}</span><span>{% if a.until_note %}{{ a.until_note }}{% elif a.until %}Until {{ a.until | niceDate }}{% endif %}</span></div>
+          <div class="meta"><span{% if ac %} class="proj"{% endif %}>{{ a.project }}</span><span>{% if a.until_note %}{{ a.until_note }}{% elif a.until %}Until {{ a.until | niceDate }}{% endif %}</span></div>
         </li>
       {%- endfor %}
       </ul>
