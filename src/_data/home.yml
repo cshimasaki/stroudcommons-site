@@ -63,8 +63,9 @@ questions:
         reduced-price.
     - question: How can I get involved?
       answer: >-
-        Use one, join one, help run one, or start a new one. Each project lists
-        what it needs right now, from an hour of your time to an investment.
+        Use commons, join a project, help run one, or start a new one. Each
+        project lists what it needs right now, from an hour of your time to an
+        investment.
       link_label: See what's needed now
       link: "#needed"
   more_label: "Read more: Why commons? (Commons Lab)"
