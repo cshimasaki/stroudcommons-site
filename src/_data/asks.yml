@@ -1,23 +1,28 @@
-# "What's needed now" asks. Each one disappears from the site after its end date.
-# Edited in Pages CMS under "What's needed".
 - kind: give
   title: Seed funding for Tiny House Commons
-  text: Until it has seed funding, the project runs on a few volunteers' spare time. Do you know a funder for community-led housing, land-based work or skills training?
+  text: >-
+    Until it has seed funding, the project runs on a few volunteers' spare time.
+    Do you know a funder for community-led housing, land-based work or skills
+    training?
   link_label: Suggest a funder
   link: /contact.html?about=funding
   project: Tiny House Commons
   until: 2027-06-30
 - kind: invest
   title: Rent vouchers for the second house
-  text: From £500. The prospectus is being prepared, so register your interest and we'll send it when it's ready. Investing carries risk, so read the prospectus before you decide.
+  text: >-
+    From £500. The prospectus is being prepared, so register your interest and
+    we'll send it when it's ready. Investing carries risk, so read the
+    prospectus before you decide.
   link_label: Register interest
   link: /contact.html?about=invest
   project: Housing Commons
   until: 2027-12-31
-  until_note: Open until the prospectus is out
 - kind: give
   title: Keep the festival going all year
-  text: Donations help the organisers run smaller gatherings through the year and plan the next festival without relying on a few exhausted volunteers.
+  text: >-
+    Donations help the organisers run smaller gatherings through the year and
+    plan the next festival without relying on a few exhausted volunteers.
   link_label: Donate to the festival
   link: https://www.festivalofcommoning.org/donate
   project: Festival of Commoning
@@ -25,14 +30,19 @@
   until_note: Ongoing
 - kind: volunteer
   title: Comment on early research drafts
-  text: Commons Lab is sharing drafts on keeping digital commons alive and on how local projects can trade with one another. Practitioners' comments are especially welcome.
+  text: >-
+    Commons Lab is sharing drafts on keeping digital commons alive and on how
+    local projects can trade with one another. Practitioners' comments are
+    especially welcome.
   link_label: Contact Commons Lab
   link: https://www.commonslab.org.uk/
   project: Commons Lab
   until: 2027-03-31
 - kind: volunteer
   title: Tell a school or youth group
-  text: Schools, Cubs and Scouts, SEND groups and youth charities already book every week. Word of mouth is how most new climbers find the wall.
+  text: >-
+    Schools, Cubs and Scouts, SEND groups and youth charities already book every
+    week. Word of mouth is how most new climbers find the wall.
   link_label: Group bookings
   link: https://climbingcommons.org/
   project: Climbing Commons
